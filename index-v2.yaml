@@ -94718,6 +94718,14 @@
   :file: data/sae-j2417_202510.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '2417'
+    year: '2026'
+    type:
+      abbr: AMS
+    revision: L
+  :file: data/sae-ams2417l.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '2418'
     date:
       year: 2015
@@ -121819,6 +121827,15 @@
   :file: data/sae-j294_202112.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '294'
+    date:
+      year: 2026
+      month: 12
+    type:
+      abbr: J
+  :file: data/sae-j294_202612.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '2940'
     date:
       year: 2011
@@ -127849,6 +127866,15 @@
     type:
       abbr: J
   :file: data/sae-j3072_202406.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '3072'
+    date:
+      year: 2026
+      month: 12
+    type:
+      abbr: J
+  :file: data/sae-j3072_202612.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '3073'
