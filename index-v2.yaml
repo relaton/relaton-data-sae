@@ -46326,6 +46326,14 @@
   :file: data/sae-j1700_202101.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '1700'
+    year: '2026'
+    type:
+      abbr: AIR
+    revision: B
+  :file: data/sae-air1700b.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '1701'
     date:
       year: 2017
@@ -97219,6 +97227,14 @@
   :file: data/sae-as24405.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '24405'
+    year: '2026'
+    type:
+      abbr: AS
+    revision: B
+  :file: data/sae-as24405b.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '2441'
     date:
       year: 2015
@@ -111882,6 +111898,15 @@
     type:
       abbr: J
   :file: data/sae-j2698_202206.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '2698'
+    date:
+      year: 2026
+      month: 12
+    type:
+      abbr: J
+  :file: data/sae-j2698_202612.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '2699'
@@ -247639,6 +247664,14 @@
   :file: data/sae-as5232.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '5232'
+    year: '2026'
+    type:
+      abbr: AS
+    revision: C
+  :file: data/sae-as5232c.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '5233'
     year: '2015'
     type:
@@ -247739,6 +247772,14 @@
   :file: data/sae-as5238.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '5238'
+    year: '2026'
+    type:
+      abbr: AS
+    revision: C
+  :file: data/sae-as5238c.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '5239'
     year: '2014'
     type:
@@ -247760,6 +247801,14 @@
     type:
       abbr: AS
   :file: data/sae-as5239.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '5239'
+    year: '2026'
+    type:
+      abbr: AS
+    revision: C
+  :file: data/sae-as5239c.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '524'
@@ -247863,6 +247912,14 @@
   :file: data/sae-as5240.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '5240'
+    year: '2026'
+    type:
+      abbr: AS
+    revision: C
+  :file: data/sae-as5240c.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '5241'
     year: '2014'
     type:
@@ -247884,6 +247941,14 @@
     type:
       abbr: AS
   :file: data/sae-as5241.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '5241'
+    year: '2026'
+    type:
+      abbr: AS
+    revision: C
+  :file: data/sae-as5241c.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '5242'
