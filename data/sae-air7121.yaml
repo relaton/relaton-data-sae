@@ -1,0 +1,72 @@
+---
+id: SAEAIR7121
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Challenges in the Application of Development Assurance and Safety Assessment
+    Processes to New and Emerging Aviation Transportation Technology
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.4271/air7121
+- type: src
+  content: https://saemobilus.sae.org/standards/air7121-challenges-application-development-assurance-safety-assessment-processes-new-emerging-aviation-transportation-technology
+docidentifier:
+- content: SAE AIR7121
+  type: SAE
+  primary: true
+- content: 10.4271/air7121
+  type: DOI
+date:
+- type: approved
+  at: '2026-12-08'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: S-18A Autonomy Committee
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'null'
+      surname:
+        language: en
+        script: Latn
+        content: 'null'
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE International
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: SAE International
+    abbreviation:
+      content: SAE
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>&lt;p&gt;New and Emerging Aviation Transportation Technologies (NEATT) are enabling a growing range of aircraft designs and use cases that differ significantly from those of conventional aircraft. These novel configurations and operations often introduce unique characteristics (referred to in this document as driving characteristics; see 3.1) that can present challenges to applicants in demonstrating that the safety intent of the regulations has been met. In particular, these challenges can affect the ability to apply the guidelines provided in ARP4754B/ED-79B and ARP4761A/ED-135 (collectively referred to here as the Recommended Practices) and to demonstrate that their associated safety objectives have been met.&lt;/p&gt;
+
+
+    &lt;p&gt;The S-18A Autonomy Committee was formed in 2019 (as the S-18 UAS working group) with the intent to develop guidelines for applying the Recommended Practices to uncrewed aircraft. It became evident that the diversity of NEATT products made it difficult to produce detailed guidance that would be broadly applicable. Furthermore, the challenges associated with applying the Recommended Practices were complex, interrelated, and not well defined. As a result, the Committee shifted its near-term focus to two foundational tasks:&lt;/p&gt;
+
+
+    &lt;ul&gt;&lt;li&gt;Identifying the driving characteristics of NEATT products that challenge the application of the Recommended Practices&lt;/li&gt;
+    &lt;li&gt;Establishing the scope and implications of these challenges to determine whether existing practices need to be supplemented or updated&lt;/li&gt;&lt;/ul&gt;</p>
+place:
+- city: 400 Commonwealth Drive
+- city: Warrendale
+ext:
+  doctype:
+    content: standard
+  flavor: sae

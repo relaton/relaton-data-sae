@@ -104142,6 +104142,16 @@
   :file: data/sae-j2534_201907.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '2534'
+    part: '1'
+    date:
+      year: 2026
+      month: 12
+    type:
+      abbr: J
+  :file: data/sae-j2534-1_202612.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: 2534-2
     date:
       year: 2020
@@ -104571,6 +104581,14 @@
       abbr: AS
     revision: B
   :file: data/sae-as25435b.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '25435'
+    year: '2026'
+    type:
+      abbr: AS
+    revision: C
+  :file: data/sae-as25435c.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '25436'
@@ -327309,6 +327327,13 @@
     type:
       abbr: ARP
   :file: data/sae-arp7120.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '7121'
+    year: '2026'
+    type:
+      abbr: AIR
+  :file: data/sae-air7121.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '7122'
