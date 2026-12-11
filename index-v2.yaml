@@ -169835,6 +169835,14 @@
   :file: data/sae-ams3819e.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '3819'
+    year: '2026'
+    type:
+      abbr: AMS
+    revision: F
+  :file: data/sae-ams3819f.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '382'
     date:
       year: 2000
@@ -327473,6 +327481,14 @@
     type:
       abbr: AS
   :file: data/sae-as7140.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '7140'
+    year: '2026'
+    type:
+      abbr: AS
+    revision: A
+  :file: data/sae-as7140a.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '7145'
