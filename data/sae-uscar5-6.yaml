@@ -1,0 +1,63 @@
+---
+id: SAEUSCAR56
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: Embrittlement Avoidance for Steel Fasteners
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.4271/uscar5-6
+- type: src
+  content: https://saemobilus.sae.org/standards/uscar5-6-embrittlement-avoidance-steel-fasteners
+docidentifier:
+- content: SAE USCAR-5-6
+  type: SAE
+  primary: true
+- content: 10.4271/uscar5-6
+  type: DOI
+date:
+- type: approved
+  at: '2026-12-17'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: USCAR
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE International
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: SAE International
+    abbreviation:
+      content: SAE
+abstract:
+- language: en
+  script: Latn
+  content: "<p>This standard outlines factors that enhance the risk of embrittlement
+    of steel fasteners and define the avoidance procedures required to minimize the
+    risk of embrittlement. \n\nHydrogen embrittlement of steel fasteners, which can
+    cause delayed brittle fractures under stress, occurs as a result of hydrogen absorption
+    during cleaning, phosphate coating, and plating processes. The susceptibility
+    to hydrogen embrittlement increases with increasing stress (internal or externally
+    applied stress) and increasing material strength (hardness). \n\nResidual phosphate
+    wire coating on the steel surface prior to heat treating can lead to the formation
+    of a phosphorus enriched surface layer. This surface layer is brittle and may
+    lower the fatigue life of the fastener. \n\nHardness values in this specification
+    are in Rockwell C (HRC) hardness scale. SAE J417 or ISO 18265 shall be referred
+    to for conversion to other scales. \n\nDeviations or noncompliance with any part
+    of this standard shall be agreed upon by the OEM.</p>"
+place:
+- city: 400 Commonwealth Drive
+- city: Warrendale
+ext:
+  doctype:
+    content: standard
+  flavor: sae

@@ -16,6 +16,13 @@
   :file: data/sae-geiastd0001.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '0001'
+    year: '2026'
+    type:
+      abbr: HRCS-PRP
+  :file: data/sae-hrcs-prp0001.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '0002'
     year: '2016'
     type:
@@ -66,6 +73,21 @@
     type:
       abbr: GEIA-OP
   :file: data/sae-geiaop0003.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '0003'
+    year: '2016'
+    type:
+      abbr: TB
+    revision: A
+  :file: data/sae-tb0003a.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '0003'
+    year: '2009'
+    type:
+      abbr: TB
+  :file: data/sae-tb0003.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '0003'
@@ -222,6 +244,21 @@
   :file: data/sae-geiastd0007c.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: 0007-1
+    year: '2013'
+    type:
+      abbr: TAHB
+  :file: data/sae-tahb0007_1.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 0007-1
+    year: '2023'
+    type:
+      abbr: TAHB
+    revision: A
+  :file: data/sae-tahb0007_1a.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '0008'
     year: '2011'
     type:
@@ -230,10 +267,25 @@
 - :id:
     _type: pubid:sae:identifier
     number: '0009'
+    year: '2013'
+    type:
+      abbr: TAHB
+  :file: data/sae-tahb0009.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '0009'
     year: '2008'
     type:
       abbr: GEIA-STD
   :file: data/sae-geiastd0009.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '0009'
+    year: '2019'
+    type:
+      abbr: TAHB
+    revision: A
+  :file: data/sae-tahb0009a.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '0009'
@@ -263,6 +315,13 @@
 - :id:
     _type: pubid:sae:identifier
     number: '001'
+    year: '2020'
+    type:
+      abbr: SS_V2X
+  :file: data/sae-ss_v2x_001.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '001'
     year: '1992'
     type:
       abbr: CRP
@@ -282,6 +341,36 @@
       abbr: GEIA-STD
     revision: A
   :file: data/sae-geiastd0010a.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '0016'
+    year: '2011'
+    type:
+      abbr: STD
+  :file: data/sae-std0016.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '0016'
+    year: '2023'
+    type:
+      abbr: STD
+    revision: A
+  :file: data/sae-std0016a.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '0017'
+    year: '2012'
+    type:
+      abbr: TASTD
+  :file: data/sae-tastd0017.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '0017'
+    year: '2022'
+    type:
+      abbr: TASTD
+    revision: A
+  :file: data/sae-tastd0017a.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '002'
@@ -422,6 +511,13 @@
     type:
       abbr: CRP
   :file: data/sae-crp-012.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '0123'
+    year: '2023'
+    type:
+      abbr: SMSOLUTIONS
+  :file: data/sae-smsolutions0123.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '013'
@@ -703,6 +799,57 @@
 - :id:
     _type: pubid:sae:identifier
     number: '1'
+    year: '2016'
+    type:
+      abbr: CRB
+  :file: data/sae-crb1.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1'
+    year: '2016'
+    type:
+      abbr: EDIB
+    revision: B
+  :file: data/sae-edib1b.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1'
+    year: '2016'
+    type:
+      abbr: EQB
+  :file: data/sae-eqb1.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1'
+    year: '2015'
+    type:
+      abbr: GEB
+  :file: data/sae-geb1.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1'
+    year: '2016'
+    type:
+      abbr: SYSB
+  :file: data/sae-sysb1.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1'
+    year: '2014'
+    type:
+      abbr: DMG
+  :file: data/sae-dmg1.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1'
+    year: '2014'
+    type:
+      abbr: HEB
+    revision: B
+  :file: data/sae-heb1b.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1'
     year: '2012'
     type:
       abbr: USCAR
@@ -716,6 +863,14 @@
       abbr: USCAR
     revision: '1'
   :file: data/sae-uscar1-1.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1'
+    year: '2005'
+    type:
+      abbr: HEB
+    revision: A
+  :file: data/sae-heb1a.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '1'
@@ -766,10 +921,26 @@
 - :id:
     _type: pubid:sae:identifier
     number: '1'
+    year: '2020'
+    type:
+      abbr: HEB
+    revision: C
+  :file: data/sae-heb1c.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1'
     year: '1941'
     type:
       abbr: AS
   :file: data/sae-as1.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1'
+    year: '2021'
+    type:
+      abbr: HEB
+    revision: D
+  :file: data/sae-heb1d.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '1'
@@ -815,6 +986,13 @@
     type:
       abbr: SSB
   :file: data/sae-ssb1_005.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1-1
+    year: '2016'
+    type:
+      abbr: EMCB
+  :file: data/sae-emcb1_1.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '10'
@@ -1012,6 +1190,15 @@
 - :id:
     _type: pubid:sae:identifier
     number: '1000'
+    date:
+      year: 2012
+      month: 5
+    type:
+      abbr: ICS
+  :file: data/sae-ics1000_201205.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1000'
     part: '1'
     date:
       year: 2012
@@ -1081,6 +1268,15 @@
     type:
       abbr: MS
   :file: data/sae-ms1000_201808.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1000'
+    date:
+      year: 2004
+      month: 9
+    type:
+      abbr: ICS
+  :file: data/sae-ics1000_200409.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '1000'
@@ -1462,6 +1658,13 @@
 - :id:
     _type: pubid:sae:identifier
     number: '1001'
+    year: '2018'
+    type:
+      abbr: SAE
+  :file: data/sae-sae1001.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1001'
     year: '2000'
     type:
       abbr: AS
@@ -1618,6 +1821,13 @@
       abbr: AS
     revision: J
   :file: data/sae-as1002j.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1002'
+    year: '2018'
+    type:
+      abbr: SAE
+  :file: data/sae-sae1002.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '1002'
@@ -2444,11 +2654,26 @@
 - :id:
     _type: pubid:sae:identifier
     number: '1007'
+    year: '2021'
+    type:
+      abbr: SAE
+  :file: data/sae-sae1007.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1007'
     year: '2022'
     type:
       abbr: AS
     revision: M
   :file: data/sae-as1007m.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1007'
+    year: '2024'
+    type:
+      abbr: SAE
+    revision: A
+  :file: data/sae-sae1007a.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '1008'
@@ -2587,9 +2812,24 @@
     number: '1008'
     year: '2022'
     type:
+      abbr: SAE
+  :file: data/sae-sae1008.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1008'
+    year: '2022'
+    type:
       abbr: AS
     revision: K
   :file: data/sae-as1008k.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1008'
+    year: '2026'
+    type:
+      abbr: SAE
+    revision: A
+  :file: data/sae-sae1008a.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '10081'
@@ -2910,11 +3150,26 @@
 - :id:
     _type: pubid:sae:identifier
     number: '1010'
+    year: '2020'
+    type:
+      abbr: SAE
+  :file: data/sae-sae1010.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1010'
     year: '2000'
     type:
       abbr: AS
     revision: D
   :file: data/sae-as1010d.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1010'
+    year: '2023'
+    type:
+      abbr: SAE
+    revision: A
+  :file: data/sae-sae1010a.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '1011'
@@ -3683,6 +3938,13 @@
   :file: data/sae-j1025_200009.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '1025'
+    year: '2025'
+    type:
+      abbr: SAE
+  :file: data/sae-sae1025.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '1026'
     year: '2002'
     type:
@@ -3725,6 +3987,13 @@
       abbr: J
     revision: A
   :file: data/sae-j1026a_197710.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1026'
+    year: '2023'
+    type:
+      abbr: SAE
+  :file: data/sae-sae1026.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '1027'
@@ -16815,6 +17084,27 @@
   :file: data/sae-as122026.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: 12207-0
+    year: '2016'
+    type:
+      abbr: IEEEEIA
+  :file: data/sae-ieeeeia12207_0.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 12207-1
+    year: '2016'
+    type:
+      abbr: IEEEEIA
+  :file: data/sae-ieeeeia12207_1.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 12207-2
+    year: '2016'
+    type:
+      abbr: IEEEEIA
+  :file: data/sae-ieeeeia12207_2.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '1221'
     year: '2013'
     type:
@@ -21511,6 +21801,13 @@
       abbr: AS
     revision: C
   :file: data/sae-as1290c.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '12906'
+    year: '2025'
+    type:
+      abbr: I/S
+  :file: data/sae-i-s12906.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '1291'
@@ -46386,6 +46683,13 @@
 - :id:
     _type: pubid:sae:identifier
     number: '1700'
+    year: '2018'
+    type:
+      abbr: IAASS-SSI
+  :file: data/sae-iaass-ssi-1700.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1700'
     year: '1986'
     type:
       abbr: AIR
@@ -61392,6 +61696,69 @@
     _type: pubid:sae:identifier
     number: '1939'
     date:
+      year: 2012
+      month: 4
+    type:
+      abbr: CS
+  :file: data/sae-cs1939_042012.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1939'
+    date:
+      year: 2011
+      month: 1
+    type:
+      abbr: CS
+  :file: data/sae-cs1939_012011.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1939'
+    date:
+      year: 2010
+      month: 2
+    type:
+      abbr: CS
+  :file: data/sae-cs1939_022010.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1939'
+    date:
+      year: 2011
+      month: 2
+    type:
+      abbr: CS
+  :file: data/sae-cs1939_022011.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1939'
+    date:
+      year: 2012
+      month: 3
+    type:
+      abbr: CS
+  :file: data/sae-cs1939_032012.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1939'
+    date:
+      year: 2010
+      month: 4
+    type:
+      abbr: CS
+  :file: data/sae-cs1939_042010.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1939'
+    date:
+      year: 2011
+      month: 4
+    type:
+      abbr: CS
+  :file: data/sae-cs1939_042011.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '1939'
+    date:
       year: 2023
       month: 6
     type:
@@ -62161,6 +62528,13 @@
     type:
       abbr: J
   :file: data/sae-j1939da_202610.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1939DA_4Q2012
+    year: '2013'
+    type:
+      abbr: J
+  :file: data/sae-j1939da_4q2012.yaml
 - :id:
     _type: pubid:sae:identifier
     number: 1939DBC
@@ -65698,6 +66072,27 @@
 - :id:
     _type: pubid:sae:identifier
     number: '2'
+    year: '2016'
+    type:
+      abbr: CRB
+  :file: data/sae-crb2.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '2'
+    year: '2016'
+    type:
+      abbr: EQB
+  :file: data/sae-eqb2.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '2'
+    year: '2014'
+    type:
+      abbr: DMG
+  :file: data/sae-dmg2.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '2'
     year: '2013'
     type:
       abbr: USCAR
@@ -67398,8 +67793,17 @@
     _type: pubid:sae:identifier
     number: 2012DA
     date:
-      year: 720
-      month: 10
+      year: 2013
+      month: 1
+    type:
+      abbr: J
+  :file: data/sae-j2012da_012013.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2012DA
+    date:
+      year: 2010
+      month: 7
     type:
       abbr: J
   :file: data/sae-j2012da_072010.yaml
@@ -67443,8 +67847,8 @@
     _type: pubid:sae:identifier
     number: 2012DTC
     date:
-      year: 1220
-      month: 7
+      year: 2007
+      month: 12
     type:
       abbr: J
   :file: data/sae-j2012dtc_122007.yaml
@@ -69644,8 +70048,17 @@
     _type: pubid:sae:identifier
     number: 2059ZIP
     date:
-      year: 1120
-      month: 8
+      year: 2013
+      month: 2
+    type:
+      abbr: J
+  :file: data/sae-j2059zip_022013.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2059ZIP
+    date:
+      year: 2008
+      month: 11
     type:
       abbr: J
   :file: data/sae-j2059zip_112008.yaml
@@ -74657,6 +75070,13 @@
       abbr: AS
     revision: C
   :file: data/sae-as21432c.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '21434'
+    year: '2021'
+    type:
+      abbr: ISO/SAE
+  :file: data/sae-iso-sae21434.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '21438'
@@ -93360,8 +93780,8 @@
     _type: pubid:sae:identifier
     number: 2403DA
     date:
-      year: 620
-      month: 12
+      year: 2012
+      month: 6
     type:
       abbr: J
   :file: data/sae-j2403da_062012.yaml
@@ -104281,6 +104701,13 @@
   :file: data/sae-j2534-1_202612.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: 2534-1_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-1_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: 2534-2
     date:
       year: 2020
@@ -104288,6 +104715,146 @@
     type:
       abbr: J
   :file: data/sae-j2534-2_202012.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/10_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-10_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/11_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-11_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/13_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-13_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/15_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-15_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/16_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-16_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/17_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-17_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/18_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-18_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/1_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-1_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/2_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-2_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/3_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-3_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/4_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-4_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/5_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-5_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/6_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-6_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/7_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-7_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/8_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-8_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/9_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-9_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/BA_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-ba_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-2/RE_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-2-re_5_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-5_4_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-5_4_00.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2534-5_5_00
+    year: '2022'
+    type:
+      abbr: J
+  :file: data/sae-j2534-5_5_00.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '2535'
@@ -108483,6 +109050,15 @@
       abbr: AMS
     revision: F
   :file: data/sae-ams2629f.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '2629'
+    date:
+      year: 2010
+      month: 10
+    type:
+      abbr: CS
+  :file: data/sae-cs2629_102010.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '2630'
@@ -113572,6 +114148,14 @@
     type:
       abbr: J
   :file: data/sae-j2739_200701.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '274'
+    year: '2016'
+    type:
+      abbr: RS
+    revision: D
+  :file: data/sae-rs274d.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '274'
@@ -124361,6 +124945,13 @@
 - :id:
     _type: pubid:sae:identifier
     number: '3'
+    year: '2016'
+    type:
+      abbr: EQB
+  :file: data/sae-eqb3.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '3'
     year: '2009'
     type:
       abbr: USCAR
@@ -129624,6 +130215,33 @@
     type:
       abbr: J
   :file: data/sae-j3097-1_202503.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 3097Z26
+    date:
+      year: 2019
+      month: 5
+    type:
+      abbr: J
+  :file: data/sae-j3097z26_201905.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 3097Z26
+    date:
+      year: 2025
+      month: 9
+    type:
+      abbr: J
+  :file: data/sae-j3097z26_202509.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 3097Z26
+    date:
+      year: 2026
+      month: 4
+    type:
+      abbr: J
+  :file: data/sae-j3097z26_202604.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '3098'
@@ -180055,6 +180673,21 @@
 - :id:
     _type: pubid:sae:identifier
     number: '4'
+    year: '2016'
+    type:
+      abbr: EQB
+  :file: data/sae-eqb4.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '4'
+    year: '2016'
+    type:
+      abbr: RB
+    revision: A
+  :file: data/sae-rb4a.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '4'
     year: '2014'
     type:
       abbr: USCAR
@@ -215729,6 +216362,51 @@
   :file: data/sae-ams4501c.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '4501'
+    date:
+      year: 2026
+      month: 11
+    type:
+      abbr: CTI
+  :file: data/sae-cti4501_202611.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '45011'
+    date:
+      year: 2026
+      month: 11
+    type:
+      abbr: CTI
+  :file: data/sae-cti45011_202611.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '45012'
+    date:
+      year: 2026
+      month: 11
+    type:
+      abbr: CTI
+  :file: data/sae-cti45012_202611.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '45013'
+    date:
+      year: 2026
+      month: 11
+    type:
+      abbr: CTI
+  :file: data/sae-cti45013_202611.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '45014'
+    date:
+      year: 2026
+      month: 10
+    type:
+      abbr: CTI
+  :file: data/sae-cti45014_202610.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '4502'
     year: '2015'
     type:
@@ -239338,6 +240016,14 @@
       abbr: USCAR
     revision: '5'
   :file: data/sae-uscar5-5.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '5'
+    year: '2026'
+    type:
+      abbr: USCAR
+    revision: '6'
+  :file: data/sae-uscar5-6.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '500'
@@ -320895,6 +321581,13 @@
   :file: data/sae-arp6673.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '6675'
+    year: '2025'
+    type:
+      abbr: IEEE/SAEAS
+  :file: data/sae-ieee-saeas6675.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '669'
     year: '2002'
     type:
@@ -322291,6 +322984,13 @@
   :file: data/sae-amsm6857.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '6857'
+    year: '2018'
+    type:
+      abbr: SAE
+  :file: data/sae-sae6857.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '6858'
     year: '2007'
     type:
@@ -322971,6 +323671,21 @@
       abbr: AMS
     revision: C
   :file: data/sae-ams6906c.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '6906'
+    year: '2019'
+    type:
+      abbr: SAE
+  :file: data/sae-sae6906.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '6906'
+    year: '2023'
+    type:
+      abbr: SAE
+    revision: A
+  :file: data/sae-sae6906a.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '6906'
@@ -354109,6 +354824,15 @@
   :file: data/sae-as8473.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '8477'
+    date:
+      year: 2026
+      month: 11
+    type:
+      abbr: SAE
+  :file: data/sae-sae8477_202611.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '8479'
     year: '2026'
     type:
@@ -362818,6 +363542,13 @@
   :file: data/sae-as8576.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '8579'
+    year: '2023'
+    type:
+      abbr: SAE
+  :file: data/sae-sae8579.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '858'
     date:
       year: 2011
@@ -365962,6 +366693,13 @@
 - :id:
     _type: pubid:sae:identifier
     number: '9'
+    year: '2016'
+    type:
+      abbr: RB
+  :file: data/sae-rb9.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '9'
     year: '1998'
     type:
       abbr: USCAR
@@ -368273,9 +369011,65 @@
     number: '9137'
     year: '2024'
     type:
+      abbr: IA
+  :file: data/sae-ia9137.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '9137'
+    year: '2024'
+    type:
       abbr: ARP
     revision: A
   :file: data/sae-arp9137a.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 9137_DEDE
+    year: '2024'
+    type:
+      abbr: IA
+  :file: data/sae-ia9137_dede.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 9137_ESES
+    year: '2024'
+    type:
+      abbr: IA
+  :file: data/sae-ia9137_eses.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 9137_FRFR
+    year: '2024'
+    type:
+      abbr: IA
+  :file: data/sae-ia9137_frfr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 9137_ITIT
+    year: '2024'
+    type:
+      abbr: IA
+  :file: data/sae-ia9137_itit.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 9137_JA
+    year: '2024'
+    type:
+      abbr: IA
+  :file: data/sae-ia9137_ja.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 9137_KOKR
+    year: '2024'
+    type:
+      abbr: IA
+  :file: data/sae-ia9137_kokr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 9137_ZHCN
+    year: '2024'
+    type:
+      abbr: IA
+  :file: data/sae-ia9137_zhcn.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '9138'
@@ -382087,3 +382881,26 @@
     type:
       abbr: J
   :file: data/sae-j999_202109.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '9990'
+    year: '2018'
+    type:
+      abbr: SAE
+  :file: data/sae-sae9990.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '9990'
+    part: '1'
+    year: '2018'
+    type:
+      abbr: SAE
+  :file: data/sae-sae9990-1.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '9990'
+    part: '2'
+    year: '2018'
+    type:
+      abbr: SAE
+  :file: data/sae-sae9990-2.yaml
