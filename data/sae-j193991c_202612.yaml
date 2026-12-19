@@ -1,0 +1,72 @@
+---
+id: SAEJ193991C_202612
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: CAN FD Network Security
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.4271/j193991c_202612
+- type: src
+  content: https://saemobilus.sae.org/standards/j193991c_202612-fd-network-security
+docidentifier:
+- content: SAE J193991C_202612
+  type: SAE
+  primary: true
+- content: 10.4271/j193991c_202612
+  type: DOI
+date:
+- type: approved
+  at: '2026-12-15'
+contributor:
+- role:
+  - type: author
+  organization:
+    name:
+    - content: Truck and Bus Control and Communications Network Committee
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'null'
+      surname:
+        language: en
+        script: Latn
+        content: 'null'
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: SAE International
+- role:
+  - type: authorizer
+  organization:
+    name:
+    - content: SAE International
+    abbreviation:
+      content: SAE
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>&lt;div class="section abstract"&gt;
+
+
+    &lt;div class="htmlview paragraph"&gt;SAE J193991C describes Secure On-board Communications with optional Encryption (SecOC/E) for networks compliant with SAE J1939-22 (CAN FD Data Link Layer) and the processes and infrastructure required to make it secure. A simplified network lifecycle with the critical SAE J193991C components in green is shown in &lt;span class="xref"&gt;Figure 1&lt;/span&gt;. Authorized ECUs authenticate themselves within the vehicle by means of digital certificates in a public key infrastructure and subsequently obtain a shared secret used to secure relevant SAE J1939 messages. These processes and techniques can be used to extend the security to multiple segments and non-SAE J1939 networks as required.&lt;/div&gt;
+
+
+
+
+    &lt;/div&gt;</p>
+place:
+- city: 400 Commonwealth Drive
+- city: Warrendale
+ext:
+  doctype:
+    content: standard
+  flavor: sae
