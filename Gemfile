@@ -6,6 +6,11 @@ source "https://rubygems.org"
 # release with `Relaton::Sae` (relaton/relaton#501).
 gem "relaton", "~> 3.1"
 
+# relaton-fetch is the producer side: the shared crawler.yml runs
+# `bundle exec relaton-fetch <dataset>` while this Gemfile names the gem,
+# instead of `bundle exec ruby crawler.rb`. Revert this line to roll back.
+gem "relaton-fetch", git: "https://github.com/relaton/relaton-fetch.git", branch: "main"
+
 # relaton's gemspec floors pubid at ~> 2.0.9; pin it here too. An older pubid
 # writes index-v2 rows without the month, part and revision, and the consumer
 # cannot read them. Verify with `bundle list | grep pubid`.
