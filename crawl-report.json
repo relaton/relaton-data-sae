@@ -1,0 +1,2567 @@
+{
+  "counts": {
+    "records_seen": 1,
+    "records_enumerated": 1,
+    "records_skipped": 0,
+    "records_fetched": 0,
+    "records_unchanged": 0,
+    "records_written": 0,
+    "records_failed": 0,
+    "records_unindexed": 816,
+    "records_pruned": 0,
+    "prune_refused": 0,
+    "collisions": 0,
+    "sources_fetched": 1,
+    "files_written": 98
+  },
+  "timings": {},
+  "upstream_errors": {},
+  "lists": {
+    "failed": [],
+    "unindexed": [
+      {
+        "file": "data/sae-ae4l-78.yaml",
+        "id": "SAE AE4L-78",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', '_', [\\x41-\\x5a], '/'] at line 1 char 12."
+      },
+      {
+        "file": "data/sae-amshhg101.yaml",
+        "id": "SAE AMSHHG101",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', '_', [\\x41-\\x5a], '/'] at line 1 char 14."
+      },
+      {
+        "file": "data/sae-amshhg101a.yaml",
+        "id": "SAE AMSHHG101A",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '/'] at line 1 char 15."
+      },
+      {
+        "file": "data/sae-amslp390.yaml",
+        "id": "SAE AMSLP390",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', '_', [\\x41-\\x5a], '/'] at line 1 char 13."
+      },
+      {
+        "file": "data/sae-amslp390a.yaml",
+        "id": "SAE AMSLP390A",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '/'] at line 1 char 14."
+      },
+      {
+        "file": "data/sae-amslp391.yaml",
+        "id": "SAE AMSLP391",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', '_', [\\x41-\\x5a], '/'] at line 1 char 13."
+      },
+      {
+        "file": "data/sae-amslp391a.yaml",
+        "id": "SAE AMSLP391A",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '/'] at line 1 char 14."
+      },
+      {
+        "file": "data/sae-ansib92-2m.yaml",
+        "id": "SAE ANSIB92.2M",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '/'] at line 1 char 15."
+      },
+      {
+        "file": "data/sae-aric758-2.yaml",
+        "id": "SAE ARIC758-2",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], [\\x41-\\x5a], '/'] at line 1 char 14."
+      },
+      {
+        "file": "data/sae-aric764.yaml",
+        "id": "SAE ARIC764",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], '.', '-', '_', [\\x41-\\x5a], '/'] at line 1 char 12."
+      },
+      {
+        "file": "data/sae-b-92-1-96.yaml",
+        "id": "SAE B-92.1/96",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], 'SECT', [\\x41-\\x5a]] at line 1 char 14."
+      },
+      {
+        "file": "data/sae-b-92-1b.yaml",
+        "id": "SAE B-92.1B",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '/'] at line 1 char 12."
+      },
+      {
+        "file": "data/sae-cpcg1_13myviper.yaml",
+        "id": "SAE CPCG1_13MYVIPER",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpcg1_14chrykl.yaml",
+        "id": "SAE CPCG1_14CHRYKL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpcg1_15chsrt.yaml",
+        "id": "SAE CPCG1_15CHSRT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpcg1_15dodsrt.yaml",
+        "id": "SAE CPCG1_15DODSRT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpcg1_15jeepsrt.yaml",
+        "id": "SAE CPCG1_15JEEPSRT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpcg1_15viper.yaml",
+        "id": "SAE CPCG1_15VIPER",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpcg2_13myviper.yaml",
+        "id": "SAE CPCG2_13MYVIPER",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpcg2_14chrykl.yaml",
+        "id": "SAE CPCG2_14CHRYKL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpcg2_15chsrt.yaml",
+        "id": "SAE CPCG2_15CHSRT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpcg2_15dodsrt.yaml",
+        "id": "SAE CPCG2_15DODSRT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpcg2_15jeepsrt.yaml",
+        "id": "SAE CPCG2_15JEEPSRT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpcg2_15viper.yaml",
+        "id": "SAE CPCG2_15VIPER",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpdc1_082-4li4.yaml",
+        "id": "SAE CPDC1_082.4LI4",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpdc1_088-4lv10.yaml",
+        "id": "SAE CPDC1_088.4LV10",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpdc1_11dchall.yaml",
+        "id": "SAE CPDC1_11DCHALL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpdc1_11dodchal.yaml",
+        "id": "SAE CPDC1_11DODCHAL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpdc1_11jeepgc.yaml",
+        "id": "SAE CPDC1_11JEEPGC",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpdc1_12dcc300c.yaml",
+        "id": "SAE CPDC1_12DCC300C",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpdc1_12jgcher.yaml",
+        "id": "SAE CPDC1_12JGCHER",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpdc1_8-3lv10.yaml",
+        "id": "SAE CPDC1_8.3LV10",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpdc2_082-4li4.yaml",
+        "id": "SAE CPDC2_082.4LI4",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpdc2_088-4lv10.yaml",
+        "id": "SAE CPDC2_088.4LV10",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpdc2_11dchall.yaml",
+        "id": "SAE CPDC2_11DCHALL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpdc2_11dodchal.yaml",
+        "id": "SAE CPDC2_11DODCHAL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpdc2_11jeepgc.yaml",
+        "id": "SAE CPDC2_11JEEPGC",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpdc2_12dcc300c.yaml",
+        "id": "SAE CPDC2_12DCC300C",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpdc2_12jgcher.yaml",
+        "id": "SAE CPDC2_12JGCHER",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpdc2_8-3lv10.yaml",
+        "id": "SAE CPDC2_8.3LV10",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfc1_07caljeep.yaml",
+        "id": "SAE CPFC1_07CALJEEP",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc1_07calpat.yaml",
+        "id": "SAE CPFC1_07CALPAT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfc1_07sebavg.yaml",
+        "id": "SAE CPFC1_07SEBAVG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfc1_09mychatx.yaml",
+        "id": "SAE CPFC1_09MYCHATX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc1_09mychmtx.yaml",
+        "id": "SAE CPFC1_09MYCHMTX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc1_09myhdram.yaml",
+        "id": "SAE CPFC1_09MYHDRAM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc1_10fiat.yaml",
+        "id": "SAE CPFC1_10FIAT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 17."
+      },
+      {
+        "file": "data/sae-cpfc1_12fiat500.yaml",
+        "id": "SAE CPFC1_12FIAT500",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc1_13dart.yaml",
+        "id": "SAE CPFC1_13DART",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 17."
+      },
+      {
+        "file": "data/sae-cpfc1_13dart14.yaml",
+        "id": "SAE CPFC1_13DART14",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfc1_13dart24.yaml",
+        "id": "SAE CPFC1_13DART24",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfc1_13dsram.yaml",
+        "id": "SAE CPFC1_13DSRAM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfc1_13ram1500.yaml",
+        "id": "SAE CPFC1_13RAM1500",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc1_14myram.yaml",
+        "id": "SAE CPFC1_14MYRAM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfc1_14rampick.yaml",
+        "id": "SAE CPFC1_14RAMPICK",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc1_16jpdur.yaml",
+        "id": "SAE CPFC1_16JPDUR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfc1_18bsgwran.yaml",
+        "id": "SAE CPFC1_18BSGWRAN",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc1_18dchcr.yaml",
+        "id": "SAE CPFC1_18DCHCR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfc1_18dem100.yaml",
+        "id": "SAE CPFC1_18DEM100",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfc1_18dsrtdem.yaml",
+        "id": "SAE CPFC1_18DSRTDEM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc1_18jtrackh.yaml",
+        "id": "SAE CPFC1_18JTRACKH",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc1_18jwrang.yaml",
+        "id": "SAE CPFC1_18JWRANG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfc1_19bv.yaml",
+        "id": "SAE CPFC1_19BV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 15."
+      },
+      {
+        "file": "data/sae-cpfc1_19challho.yaml",
+        "id": "SAE CPFC1_19CHALLHO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc1_19dodchhm.yaml",
+        "id": "SAE CPFC1_19DODCHHM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc1_19dtram.yaml",
+        "id": "SAE CPFC1_19DTRAM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfc1_19dtrambs.yaml",
+        "id": "SAE CPFC1_19DTRAMBS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc1_19ram.yaml",
+        "id": "SAE CPFC1_19RAM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 16."
+      },
+      {
+        "file": "data/sae-cpfc1_20dodchrg.yaml",
+        "id": "SAE CPFC1_20DODCHRG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc1_22wsgrwag.yaml",
+        "id": "SAE CPFC1_22WSGRWAG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc1_23dchalsr.yaml",
+        "id": "SAE CPFC1_23DCHALSR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc1_23dodsr85.yaml",
+        "id": "SAE CPFC1_23DODSR85",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_07caljeep.yaml",
+        "id": "SAE CPFC2_07CALJEEP",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_07calpat.yaml",
+        "id": "SAE CPFC2_07CALPAT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfc2_07sebavg.yaml",
+        "id": "SAE CPFC2_07SEBAVG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfc2_09mychatx.yaml",
+        "id": "SAE CPFC2_09MYCHATX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_09mychmtx.yaml",
+        "id": "SAE CPFC2_09MYCHMTX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_09myhdram.yaml",
+        "id": "SAE CPFC2_09MYHDRAM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_10fiat.yaml",
+        "id": "SAE CPFC2_10FIAT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 17."
+      },
+      {
+        "file": "data/sae-cpfc2_12fiat500.yaml",
+        "id": "SAE CPFC2_12FIAT500",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_13dart.yaml",
+        "id": "SAE CPFC2_13DART",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 17."
+      },
+      {
+        "file": "data/sae-cpfc2_13dart14.yaml",
+        "id": "SAE CPFC2_13DART14",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfc2_13dart24.yaml",
+        "id": "SAE CPFC2_13DART24",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfc2_13dsram.yaml",
+        "id": "SAE CPFC2_13DSRAM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfc2_13ram1500.yaml",
+        "id": "SAE CPFC2_13RAM1500",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_14myram.yaml",
+        "id": "SAE CPFC2_14MYRAM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfc2_14rampick.yaml",
+        "id": "SAE CPFC2_14RAMPICK",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_16jpdur.yaml",
+        "id": "SAE CPFC2_16JPDUR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfc2_18bsgwran.yaml",
+        "id": "SAE CPFC2_18BSGWRAN",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_18dchcr.yaml",
+        "id": "SAE CPFC2_18DCHCR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfc2_18dem100.yaml",
+        "id": "SAE CPFC2_18DEM100",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfc2_18dsrtdem.yaml",
+        "id": "SAE CPFC2_18DSRTDEM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_18jtrackh.yaml",
+        "id": "SAE CPFC2_18JTRACKH",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_18jwrang.yaml",
+        "id": "SAE CPFC2_18JWRANG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfc2_19bv.yaml",
+        "id": "SAE CPFC2_19BV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 15."
+      },
+      {
+        "file": "data/sae-cpfc2_19challho.yaml",
+        "id": "SAE CPFC2_19CHALLHO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_19dodchhm.yaml",
+        "id": "SAE CPFC2_19DODCHHM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_19dtram.yaml",
+        "id": "SAE CPFC2_19DTRAM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfc2_19dtrambs.yaml",
+        "id": "SAE CPFC2_19DTRAMBS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_19ram.yaml",
+        "id": "SAE CPFC2_19RAM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 16."
+      },
+      {
+        "file": "data/sae-cpfc2_20dodchrg.yaml",
+        "id": "SAE CPFC2_20DODCHRG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_22wsgrwag.yaml",
+        "id": "SAE CPFC2_22WSGRWAG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_23dchalsr.yaml",
+        "id": "SAE CPFC2_23DCHALSR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfc2_23dodsr85.yaml",
+        "id": "SAE CPFC2_23DODSR85",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_07edgemkx.yaml",
+        "id": "SAE CPFD1_07EDGEMKX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_07mkz.yaml",
+        "id": "SAE CPFD1_07MKZ",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 16."
+      },
+      {
+        "file": "data/sae-cpfd1_07mzdcx9.yaml",
+        "id": "SAE CPFD1_07MZDCX9",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd1_07shelbyg.yaml",
+        "id": "SAE CPFD1_07SHELBYG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_08taurus.yaml",
+        "id": "SAE CPFD1_08TAURUS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd1_09escape.yaml",
+        "id": "SAE CPFD1_09ESCAPE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd1_09expsptr.yaml",
+        "id": "SAE CPFD1_09EXPSPTR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_09f150.yaml",
+        "id": "SAE CPFD1_09F150",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 17."
+      },
+      {
+        "file": "data/sae-cpfd1_09f15054.yaml",
+        "id": "SAE CPFD1_09F15054",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd1_09f150ffv.yaml",
+        "id": "SAE CPFD1_09F150FFV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_09flex.yaml",
+        "id": "SAE CPFD1_09FLEX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 17."
+      },
+      {
+        "file": "data/sae-cpfd1_09lmkspre.yaml",
+        "id": "SAE CPFD1_09LMKSPRE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_09lmksv6.yaml",
+        "id": "SAE CPFD1_09LMKSV6",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd1_10fusion.yaml",
+        "id": "SAE CPFD1_10FUSION",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd1_10fusn.yaml",
+        "id": "SAE CPFD1_10FUSN",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 17."
+      },
+      {
+        "file": "data/sae-cpfd1_10gt500ms.yaml",
+        "id": "SAE CPFD1_10GT500MS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_10mmflex.yaml",
+        "id": "SAE CPFD1_10MMFLEX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd1_10mmfltau.yaml",
+        "id": "SAE CPFD1_10MMFLTAU",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_10taursho.yaml",
+        "id": "SAE CPFD1_10TAURSHO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_11fdf150.yaml",
+        "id": "SAE CPFD1_11FDF150",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd1_11fedge.yaml",
+        "id": "SAE CPFD1_11FEDGE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfd1_11ff150.yaml",
+        "id": "SAE CPFD1_11FF150",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfd1_11lnmkx.yaml",
+        "id": "SAE CPFD1_11LNMKX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfd1_11mst91ro.yaml",
+        "id": "SAE CPFD1_11MST91RO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_11must91r.yaml",
+        "id": "SAE CPFD1_11MUST91R",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_11must95r.yaml",
+        "id": "SAE CPFD1_11MUST95R",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_11must98r.yaml",
+        "id": "SAE CPFD1_11MUST98R",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_11shmstgt.yaml",
+        "id": "SAE CPFD1_11SHMSTGT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_11supduty.yaml",
+        "id": "SAE CPFD1_11SUPDUTY",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_13escape.yaml",
+        "id": "SAE CPFD1_13ESCAPE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd1_13fflex.yaml",
+        "id": "SAE CPFD1_13FFLEX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfd1_13hevfus.yaml",
+        "id": "SAE CPFD1_13HEVFUS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd1_13mkstff.yaml",
+        "id": "SAE CPFD1_13MKSTFF",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd1_13mustang.yaml",
+        "id": "SAE CPFD1_13MUSTANG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_13taurreg.yaml",
+        "id": "SAE CPFD1_13TAURREG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_15edgest.yaml",
+        "id": "SAE CPFD1_15EDGEST",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd1_15edgetra.yaml",
+        "id": "SAE CPFD1_15EDGETRA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_15f150e85.yaml",
+        "id": "SAE CPFD1_15F150E85",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_15f150reg.yaml",
+        "id": "SAE CPFD1_15F150REG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_15linmkc.yaml",
+        "id": "SAE CPFD1_15LINMKC",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd1_15mkctr.yaml",
+        "id": "SAE CPFD1_15MKCTR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfd1_15mustaut.yaml",
+        "id": "SAE CPFD1_15MUSTAUT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_15mustg91.yaml",
+        "id": "SAE CPFD1_15MUSTG91",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_15mustg98.yaml",
+        "id": "SAE CPFD1_15MUSTG98",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_15mustman.yaml",
+        "id": "SAE CPFD1_15MUSTMAN",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_16explo.yaml",
+        "id": "SAE CPFD1_16EXPLO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfd1_16exptr.yaml",
+        "id": "SAE CPFD1_16EXPTR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfd1_16focstea.yaml",
+        "id": "SAE CPFD1_16FOCSTEA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_16foctran.yaml",
+        "id": "SAE CPFD1_16FOCTRAN",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_16transco.yaml",
+        "id": "SAE CPFD1_16TRANSCO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_17fescape.yaml",
+        "id": "SAE CPFD1_17FESCAPE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_17ffusion.yaml",
+        "id": "SAE CPFD1_17FFUSION",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_17fordgt.yaml",
+        "id": "SAE CPFD1_17FORDGT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd1_18musgt91.yaml",
+        "id": "SAE CPFD1_18MUSGT91",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd1_18musgt98.yaml",
+        "id": "SAE CPFD1_18MUSGT98",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_07edgemkx.yaml",
+        "id": "SAE CPFD2_07EDGEMKX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_07mkz.yaml",
+        "id": "SAE CPFD2_07MKZ",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 16."
+      },
+      {
+        "file": "data/sae-cpfd2_07mzdcx9.yaml",
+        "id": "SAE CPFD2_07MZDCX9",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd2_07shelbyg.yaml",
+        "id": "SAE CPFD2_07SHELBYG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_08taurus.yaml",
+        "id": "SAE CPFD2_08TAURUS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd2_09escape.yaml",
+        "id": "SAE CPFD2_09ESCAPE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd2_09expsptr.yaml",
+        "id": "SAE CPFD2_09EXPSPTR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_09f150.yaml",
+        "id": "SAE CPFD2_09F150",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 17."
+      },
+      {
+        "file": "data/sae-cpfd2_09f15054.yaml",
+        "id": "SAE CPFD2_09F15054",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd2_09f150ffv.yaml",
+        "id": "SAE CPFD2_09F150FFV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_09flex.yaml",
+        "id": "SAE CPFD2_09FLEX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 17."
+      },
+      {
+        "file": "data/sae-cpfd2_09lmkspre.yaml",
+        "id": "SAE CPFD2_09LMKSPRE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_09lmksv6.yaml",
+        "id": "SAE CPFD2_09LMKSV6",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd2_10fusion.yaml",
+        "id": "SAE CPFD2_10FUSION",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd2_10fusn.yaml",
+        "id": "SAE CPFD2_10FUSN",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 17."
+      },
+      {
+        "file": "data/sae-cpfd2_10gt500ms.yaml",
+        "id": "SAE CPFD2_10GT500MS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_10mmflex.yaml",
+        "id": "SAE CPFD2_10MMFLEX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd2_10mmfltau.yaml",
+        "id": "SAE CPFD2_10MMFLTAU",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_10taursho.yaml",
+        "id": "SAE CPFD2_10TAURSHO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_11fdf150.yaml",
+        "id": "SAE CPFD2_11FDF150",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd2_11fedge.yaml",
+        "id": "SAE CPFD2_11FEDGE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfd2_11ff150.yaml",
+        "id": "SAE CPFD2_11FF150",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfd2_11lnmkx.yaml",
+        "id": "SAE CPFD2_11LNMKX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfd2_11mst91ro.yaml",
+        "id": "SAE CPFD2_11MST91RO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_11must91r.yaml",
+        "id": "SAE CPFD2_11MUST91R",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_11must95r.yaml",
+        "id": "SAE CPFD2_11MUST95R",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_11must98r.yaml",
+        "id": "SAE CPFD2_11MUST98R",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_11shmstgt.yaml",
+        "id": "SAE CPFD2_11SHMSTGT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_11supduty.yaml",
+        "id": "SAE CPFD2_11SUPDUTY",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_13escape.yaml",
+        "id": "SAE CPFD2_13ESCAPE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd2_13fflex.yaml",
+        "id": "SAE CPFD2_13FFLEX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfd2_13hevfus.yaml",
+        "id": "SAE CPFD2_13HEVFUS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd2_13mkstff.yaml",
+        "id": "SAE CPFD2_13MKSTFF",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd2_13mustang.yaml",
+        "id": "SAE CPFD2_13MUSTANG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_13taurreg.yaml",
+        "id": "SAE CPFD2_13TAURREG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_15edgest.yaml",
+        "id": "SAE CPFD2_15EDGEST",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd2_15edgetra.yaml",
+        "id": "SAE CPFD2_15EDGETRA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_15f150e85.yaml",
+        "id": "SAE CPFD2_15F150E85",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_15f150reg.yaml",
+        "id": "SAE CPFD2_15F150REG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_15linmkc.yaml",
+        "id": "SAE CPFD2_15LINMKC",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd2_15mkctr.yaml",
+        "id": "SAE CPFD2_15MKCTR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfd2_15mustaut.yaml",
+        "id": "SAE CPFD2_15MUSTAUT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_15mustg91.yaml",
+        "id": "SAE CPFD2_15MUSTG91",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_15mustg98.yaml",
+        "id": "SAE CPFD2_15MUSTG98",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_15mustman.yaml",
+        "id": "SAE CPFD2_15MUSTMAN",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_16explo.yaml",
+        "id": "SAE CPFD2_16EXPLO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfd2_16exptr.yaml",
+        "id": "SAE CPFD2_16EXPTR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpfd2_16focstea.yaml",
+        "id": "SAE CPFD2_16FOCSTEA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_16foctran.yaml",
+        "id": "SAE CPFD2_16FOCTRAN",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_16transco.yaml",
+        "id": "SAE CPFD2_16TRANSCO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_17fescape.yaml",
+        "id": "SAE CPFD2_17FESCAPE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_17ffusion.yaml",
+        "id": "SAE CPFD2_17FFUSION",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_17fordgt.yaml",
+        "id": "SAE CPFD2_17FORDGT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpfd2_18musgt91.yaml",
+        "id": "SAE CPFD2_18MUSGT91",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpfd2_18musgt98.yaml",
+        "id": "SAE CPFD2_18MUSGT98",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_075latsat.yaml",
+        "id": "SAE CPGM1_075LATSAT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07j35s1sa.yaml",
+        "id": "SAE CPGM1_07J35S1SA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07l61satv.yaml",
+        "id": "SAE CPGM1_07L61SATV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07l76full.yaml",
+        "id": "SAE CPGM1_07L76FULL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07l76truc.yaml",
+        "id": "SAE CPGM1_07L76TRUC",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07l92cadf.yaml",
+        "id": "SAE CPGM1_07L92CADF",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07l92full.yaml",
+        "id": "SAE CPGM1_07L92FULL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07lc9full.yaml",
+        "id": "SAE CPGM1_07LC9FULL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07le5g6.yaml",
+        "id": "SAE CPGM1_07LE5G6",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpgm1_07lh6_lc9.yaml",
+        "id": "SAE CPGM1_07LH6_LC9",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07lh6mids.yaml",
+        "id": "SAE CPGM1_07LH6MIDS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07ly2full.yaml",
+        "id": "SAE CPGM1_07LY2FULL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07ly2truc.yaml",
+        "id": "SAE CPGM1_07LY2TRUC",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07ly5lmgf.yaml",
+        "id": "SAE CPGM1_07LY5LMGF",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07ly6fltr.yaml",
+        "id": "SAE CPGM1_07LY6FLTR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07ly6hdft.yaml",
+        "id": "SAE CPGM1_07LY6HDFT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07ly6heav.yaml",
+        "id": "SAE CPGM1_07LY6HEAV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07ly7dual.yaml",
+        "id": "SAE CPGM1_07LY7DUAL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07ly7g6au.yaml",
+        "id": "SAE CPGM1_07LY7G6AU",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07ly7sing.yaml",
+        "id": "SAE CPGM1_07LY7SING",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07ly7suzu.yaml",
+        "id": "SAE CPGM1_07LY7SUZU",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07lz4g6.yaml",
+        "id": "SAE CPGM1_07LZ4G6",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpgm1_07lz4g6se.yaml",
+        "id": "SAE CPGM1_07LZ4G6SE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_07lz8impa.yaml",
+        "id": "SAE CPGM1_07LZ8IMPA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08l61coba.yaml",
+        "id": "SAE CPGM1_08L61COBA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08l61hhr.yaml",
+        "id": "SAE CPGM1_08L61HHR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_08l92hmh2.yaml",
+        "id": "SAE CPGM1_08L92HMH2",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08latvue.yaml",
+        "id": "SAE CPGM1_08LATVUE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_08le5coba.yaml",
+        "id": "SAE CPGM1_08LE5COBA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08le5hhr.yaml",
+        "id": "SAE CPGM1_08LE5HHR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_08le5satv.yaml",
+        "id": "SAE CPGM1_08LE5SATV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08le5sols.yaml",
+        "id": "SAE CPGM1_08LE5SOLS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08lfatahy.yaml",
+        "id": "SAE CPGM1_08LFATAHY",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08lh6saen.yaml",
+        "id": "SAE CPGM1_08LH6SAEN",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08lh8hmh3.yaml",
+        "id": "SAE CPGM1_08LH8HMH3",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08ll8trai.yaml",
+        "id": "SAE CPGM1_08LL8TRAI",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08llrcolo.yaml",
+        "id": "SAE CPGM1_08LLRCOLO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08llrhumm.yaml",
+        "id": "SAE CPGM1_08LLRHUMM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08lltcts.yaml",
+        "id": "SAE CPGM1_08LLTCTS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_08lltsts.yaml",
+        "id": "SAE CPGM1_08LLTSTS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_08llvcolo.yaml",
+        "id": "SAE CPGM1_08LLVCOLO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08lnfcob.yaml",
+        "id": "SAE CPGM1_08LNFCOB",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_08lnfcoba.yaml",
+        "id": "SAE CPGM1_08LNFCOBA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08lnfhhra.yaml",
+        "id": "SAE CPGM1_08LNFHHRA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08lnfhhrm.yaml",
+        "id": "SAE CPGM1_08LNFHHRM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08ls3corv.yaml",
+        "id": "SAE CPGM1_08LS3CORV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08ls3vett.yaml",
+        "id": "SAE CPGM1_08LS3VETT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08ls4buic.yaml",
+        "id": "SAE CPGM1_08LS4BUIC",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08ls4imgp.yaml",
+        "id": "SAE CPGM1_08LS4IMGP",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08ly7vue.yaml",
+        "id": "SAE CPGM1_08LY7VUE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_08lz4g6au.yaml",
+        "id": "SAE CPGM1_08LZ4G6AU",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08lz4sat.yaml",
+        "id": "SAE CPGM1_08LZ4SAT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_08lz9g6co.yaml",
+        "id": "SAE CPGM1_08LZ9G6CO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08lzgimpa.yaml",
+        "id": "SAE CPGM1_08LZGIMPA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_08malaur.yaml",
+        "id": "SAE CPGM1_08MALAUR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_08pontg6.yaml",
+        "id": "SAE CPGM1_08PONTG6",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_08satvue.yaml",
+        "id": "SAE CPGM1_08SATVUE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_09cadctsv.yaml",
+        "id": "SAE CPGM1_09CADCTSV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_09lapcoba.yaml",
+        "id": "SAE CPGM1_09LAPCOBA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_09le8hhr.yaml",
+        "id": "SAE CPGM1_09LE8HHR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_09le8hhr2.yaml",
+        "id": "SAE CPGM1_09LE8HHR2",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_09le9hhr.yaml",
+        "id": "SAE CPGM1_09LE9HHR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_09le9hhre.yaml",
+        "id": "SAE CPGM1_09LE9HHRE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_09lgdchim.yaml",
+        "id": "SAE CPGM1_09LGDCHIM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_09lgdlz9b.yaml",
+        "id": "SAE CPGM1_09LGDLZ9B",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_09ls9corv.yaml",
+        "id": "SAE CPGM1_09LS9CORV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_09lze4fep.yaml",
+        "id": "SAE CPGM1_09LZE4FEP",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_09lzelz4p.yaml",
+        "id": "SAE CPGM1_09LZELZ4P",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10blacall.yaml",
+        "id": "SAE CPGM1_10BLACALL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10blalawd.yaml",
+        "id": "SAE CPGM1_10BLALAWD",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10cadctss.yaml",
+        "id": "SAE CPGM1_10CADCTSS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10cadcwag.yaml",
+        "id": "SAE CPGM1_10CADCWAG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10cadsaab.yaml",
+        "id": "SAE CPGM1_10CADSAAB",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10cadsts.yaml",
+        "id": "SAE CPGM1_10CADSTS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_10camaro.yaml",
+        "id": "SAE CPGM1_10CAMARO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_10camero.yaml",
+        "id": "SAE CPGM1_10CAMERO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_10cgssbe.yaml",
+        "id": "SAE CPGM1_10CGSSBE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_10chevcam.yaml",
+        "id": "SAE CPGM1_10CHEVCAM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10chssty.yaml",
+        "id": "SAE CPGM1_10CHSSTY",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_10chtyas.yaml",
+        "id": "SAE CPGM1_10CHTYAS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_10e0g6ma.yaml",
+        "id": "SAE CPGM1_10E0G6MA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_10equterr.yaml",
+        "id": "SAE CPGM1_10EQUTERR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10g6maec.yaml",
+        "id": "SAE CPGM1_10G6MAEC",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_10h3cc.yaml",
+        "id": "SAE CPGM1_10H3CC",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 17."
+      },
+      {
+        "file": "data/sae-cpgm1_10ihdfves.yaml",
+        "id": "SAE CPGM1_10IHDFVES",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10ilghhds.yaml",
+        "id": "SAE CPGM1_10ILGHHDS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10laalfwd.yaml",
+        "id": "SAE CPGM1_10LAALFWD",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10lafbuic.yaml",
+        "id": "SAE CPGM1_10LAFBUIC",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10lafchgm.yaml",
+        "id": "SAE CPGM1_10LAFCHGM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10lf1cts.yaml",
+        "id": "SAE CPGM1_10LF1CTS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_10tyasbex.yaml",
+        "id": "SAE CPGM1_10TYASBEX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10tyesshy.yaml",
+        "id": "SAE CPGM1_10TYESSHY",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10vanexsa.yaml",
+        "id": "SAE CPGM1_10VANEXSA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10vangr10.yaml",
+        "id": "SAE CPGM1_10VANGR10",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_10vanls10.yaml",
+        "id": "SAE CPGM1_10VANLS10",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_11captiva.yaml",
+        "id": "SAE CPGM1_11CAPTIVA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_11chcruz.yaml",
+        "id": "SAE CPGM1_11CHCRUZ",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_11chevolt.yaml",
+        "id": "SAE CPGM1_11CHEVOLT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_11chsilhd.yaml",
+        "id": "SAE CPGM1_11CHSILHD",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_11cruzgcv.yaml",
+        "id": "SAE CPGM1_11CRUZGCV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_11ctscoup.yaml",
+        "id": "SAE CPGM1_11CTSCOUP",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_11hdtrss.yaml",
+        "id": "SAE CPGM1_11HDTRSS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_11lf1cts.yaml",
+        "id": "SAE CPGM1_11LF1CTS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_11silhdsi.yaml",
+        "id": "SAE CPGM1_11SILHDSI",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_11silsieh.yaml",
+        "id": "SAE CPGM1_11SILSIEH",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_11tsysce.yaml",
+        "id": "SAE CPGM1_11TSYSCE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_11vettez.yaml",
+        "id": "SAE CPGM1_11VETTEZ",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_12blacros.yaml",
+        "id": "SAE CPGM1_12BLACROS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_12breggs.yaml",
+        "id": "SAE CPGM1_12BREGGS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_12bverano.yaml",
+        "id": "SAE CPGM1_12BVERANO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_12cadcts.yaml",
+        "id": "SAE CPGM1_12CADCTS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_12cadsrx.yaml",
+        "id": "SAE CPGM1_12CADSRX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_12camzl1.yaml",
+        "id": "SAE CPGM1_12CAMZL1",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_12chevcam.yaml",
+        "id": "SAE CPGM1_12CHEVCAM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_12impala.yaml",
+        "id": "SAE CPGM1_12IMPALA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_12impciv.yaml",
+        "id": "SAE CPGM1_12IMPCIV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_12mybceas.yaml",
+        "id": "SAE CPGM1_12MYBCEAS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_12orlando.yaml",
+        "id": "SAE CPGM1_12ORLANDO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_12sonicat.yaml",
+        "id": "SAE CPGM1_12SONICAT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_12sonicmt.yaml",
+        "id": "SAE CPGM1_12SONICMT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_13bverano.yaml",
+        "id": "SAE CPGM1_13BVERANO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_13hflfxca.yaml",
+        "id": "SAE CPGM1_13HFLFXCA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_13lcvmali.yaml",
+        "id": "SAE CPGM1_13LCVMALI",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_13lfxats.yaml",
+        "id": "SAE CPGM1_13LFXATS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_13lfxequ.yaml",
+        "id": "SAE CPGM1_13LFXEQU",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_13ltgcada.yaml",
+        "id": "SAE CPGM1_13LTGCADA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_13ltgmal.yaml",
+        "id": "SAE CPGM1_13LTGMAL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_13mycad.yaml",
+        "id": "SAE CPGM1_13MYCAD",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpgm1_13myspark.yaml",
+        "id": "SAE CPGM1_13MYSPARK",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_1415pick.yaml",
+        "id": "SAE CPGM1_1415PICK",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_14cadxts.yaml",
+        "id": "SAE CPGM1_14CADXTS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_14ils7cam.yaml",
+        "id": "SAE CPGM1_14ILS7CAM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_14l83e10.yaml",
+        "id": "SAE CPGM1_14L83E10",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_14l83e85.yaml",
+        "id": "SAE CPGM1_14L83E85",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_14lf3cad.yaml",
+        "id": "SAE CPGM1_14LF3CAD",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_14lf3cts.yaml",
+        "id": "SAE CPGM1_14LF3CTS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_14lfxblac.yaml",
+        "id": "SAE CPGM1_14LFXBLAC",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_14lfxcts.yaml",
+        "id": "SAE CPGM1_14LFXCTS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_14lfximpa.yaml",
+        "id": "SAE CPGM1_14LFXIMPA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_14lghexp.yaml",
+        "id": "SAE CPGM1_14LGHEXP",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_14lkwmali.yaml",
+        "id": "SAE CPGM1_14LKWMALI",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_14lt1corv.yaml",
+        "id": "SAE CPGM1_14LT1CORV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_14lt1nppc.yaml",
+        "id": "SAE CPGM1_14LT1NPPC",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_14ltgcad.yaml",
+        "id": "SAE CPGM1_14LTGCAD",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_14ltgmal.yaml",
+        "id": "SAE CPGM1_14LTGMAL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_14lv385.yaml",
+        "id": "SAE CPGM1_14LV385",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpgm1_14lv3silv.yaml",
+        "id": "SAE CPGM1_14LV3SILV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_14myimpal.yaml",
+        "id": "SAE CPGM1_14MYIMPAL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_15colorad.yaml",
+        "id": "SAE CPGM1_15COLORAD",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_15lfricng.yaml",
+        "id": "SAE CPGM1_15LFRICNG",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_15lfripon.yaml",
+        "id": "SAE CPGM1_15LFRIPON",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_15lfxcoca.yaml",
+        "id": "SAE CPGM1_15LFXCOCA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_15lfxtruc.yaml",
+        "id": "SAE CPGM1_15LFXTRUC",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_15lt4corv.yaml",
+        "id": "SAE CPGM1_15LT4CORV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_15s10e100.yaml",
+        "id": "SAE CPGM1_15S10E100",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_15s10e22.yaml",
+        "id": "SAE CPGM1_15S10E22",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_16chcama.yaml",
+        "id": "SAE CPGM1_16CHCAMA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_16lcvimpa.yaml",
+        "id": "SAE CPGM1_16LCVIMPA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_16lcvmal.yaml",
+        "id": "SAE CPGM1_16LCVMAL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_16le2cruz.yaml",
+        "id": "SAE CPGM1_16LE2CRUZ",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_16le2enco.yaml",
+        "id": "SAE CPGM1_16LE2ENCO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_16lf4atsv.yaml",
+        "id": "SAE CPGM1_16LF4ATSV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_16lfvmali.yaml",
+        "id": "SAE CPGM1_16LFVMALI",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_16lgwcad.yaml",
+        "id": "SAE CPGM1_16LGWCAD",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_16lgxcad.yaml",
+        "id": "SAE CPGM1_16LGXCAD",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_16lgxcam.yaml",
+        "id": "SAE CPGM1_16LGXCAM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_16lgxct6.yaml",
+        "id": "SAE CPGM1_16LGXCT6",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_16lt4cts.yaml",
+        "id": "SAE CPGM1_16LT4CTS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_16ltgcama.yaml",
+        "id": "SAE CPGM1_16LTGCAMA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_16opelcas.yaml",
+        "id": "SAE CPGM1_16OPELCAS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_16opelmal.yaml",
+        "id": "SAE CPGM1_16OPELMAL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_16savexp.yaml",
+        "id": "SAE CPGM1_16SAVEXP",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_16silvsie.yaml",
+        "id": "SAE CPGM1_16SILVSIE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_16spkmr7.yaml",
+        "id": "SAE CPGM1_16SPKMR7",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_16spkmr8.yaml",
+        "id": "SAE CPGM1_16SPKMR8",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_17bulacr.yaml",
+        "id": "SAE CPGM1_17BULACR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_17cadxt5.yaml",
+        "id": "SAE CPGM1_17CADXT5",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_17gmccan.yaml",
+        "id": "SAE CPGM1_17GMCCAN",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_17l3avolt.yaml",
+        "id": "SAE CPGM1_17L3AVOLT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_17lcvacad.yaml",
+        "id": "SAE CPGM1_17LCVACAD",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_17lcvbenv.yaml",
+        "id": "SAE CPGM1_17LCVBENV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_17lgxacad.yaml",
+        "id": "SAE CPGM1_17LGXACAD",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_17lt4cama.yaml",
+        "id": "SAE CPGM1_17LT4CAMA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_18chvequ.yaml",
+        "id": "SAE CPGM1_18CHVEQU",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_18lfytrbu.yaml",
+        "id": "SAE CPGM1_18LFYTRBU",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_18lgxrega.yaml",
+        "id": "SAE CPGM1_18LGXREGA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_18lhnlacr.yaml",
+        "id": "SAE CPGM1_18LHNLACR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_18lyxequt.yaml",
+        "id": "SAE CPGM1_18LYXEQUT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_19carline.yaml",
+        "id": "SAE CPGM1_19CARLINE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_19l82silv.yaml",
+        "id": "SAE CPGM1_19L82SILV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_19l87t1xx.yaml",
+        "id": "SAE CPGM1_19L87T1XX",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_19lgxblaz.yaml",
+        "id": "SAE CPGM1_19LGXBLAZ",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_19lm2silv.yaml",
+        "id": "SAE CPGM1_19LM2SILV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_19lsycad.yaml",
+        "id": "SAE CPGM1_19LSYCAD",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_19lt5corv.yaml",
+        "id": "SAE CPGM1_19LT5CORV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_19ltact6.yaml",
+        "id": "SAE CPGM1_19LTACT6",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_19ltact6v.yaml",
+        "id": "SAE CPGM1_19LTACT6V",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_19lv3silv.yaml",
+        "id": "SAE CPGM1_19LV3SILV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_19silvsie.yaml",
+        "id": "SAE CPGM1_19SILVSIE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_20acablz.yaml",
+        "id": "SAE CPGM1_20ACABLZ",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_20cadct4p.yaml",
+        "id": "SAE CPGM1_20CADCT4P",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_20cadct4v.yaml",
+        "id": "SAE CPGM1_20CADCT4V",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_20cadxt6.yaml",
+        "id": "SAE CPGM1_20CADXT6",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_20l8tsilv.yaml",
+        "id": "SAE CPGM1_20L8TSILV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_20lihenco.yaml",
+        "id": "SAE CPGM1_20LIHENCO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_20lsycad.yaml",
+        "id": "SAE CPGM1_20LSYCAD",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_20lt2corn.yaml",
+        "id": "SAE CPGM1_20LT2CORN",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_20lt2cors.yaml",
+        "id": "SAE CPGM1_20LT2CORS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_dw10aveo.yaml",
+        "id": "SAE CPGM1_DW10AVEO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm1_hhr.yaml",
+        "id": "SAE CPGM1_HHR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 14."
+      },
+      {
+        "file": "data/sae-cpgm1_l37.yaml",
+        "id": "SAE CPGM1_L37",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 14."
+      },
+      {
+        "file": "data/sae-cpgm1_l61cobalt.yaml",
+        "id": "SAE CPGM1_L61COBALT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_l61hhr.yaml",
+        "id": "SAE CPGM1_L61HHR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 17."
+      },
+      {
+        "file": "data/sae-cpgm1_l61malibu.yaml",
+        "id": "SAE CPGM1_L61MALIBU",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_l61saturn.yaml",
+        "id": "SAE CPGM1_L61SATURN",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_l92.yaml",
+        "id": "SAE CPGM1_L92",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 14."
+      },
+      {
+        "file": "data/sae-cpgm1_latsaturn.yaml",
+        "id": "SAE CPGM1_LATSATURN",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_lc3.yaml",
+        "id": "SAE CPGM1_LC3",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 14."
+      },
+      {
+        "file": "data/sae-cpgm1_ld8.yaml",
+        "id": "SAE CPGM1_LD8",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 14."
+      },
+      {
+        "file": "data/sae-cpgm1_le5cobalt.yaml",
+        "id": "SAE CPGM1_LE5COBALT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_le5saturn.yaml",
+        "id": "SAE CPGM1_LE5SATURN",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_le5solsti.yaml",
+        "id": "SAE CPGM1_LE5SOLSTI",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_ll8.yaml",
+        "id": "SAE CPGM1_LL8",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 14."
+      },
+      {
+        "file": "data/sae-cpgm1_llrcolora.yaml",
+        "id": "SAE CPGM1_LLRCOLORA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_llrhummer.yaml",
+        "id": "SAE CPGM1_LLRHUMMER",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_llvcolora.yaml",
+        "id": "SAE CPGM1_LLVCOLORA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_ls7.yaml",
+        "id": "SAE CPGM1_LS7",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 14."
+      },
+      {
+        "file": "data/sae-cpgm1_lz4.yaml",
+        "id": "SAE CPGM1_LZ4",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 14."
+      },
+      {
+        "file": "data/sae-cpgm1_lz9g6.yaml",
+        "id": "SAE CPGM1_LZ9G6",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 16."
+      },
+      {
+        "file": "data/sae-cpgm1_lz9impala.yaml",
+        "id": "SAE CPGM1_LZ9IMPALA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_lz9malibu.yaml",
+        "id": "SAE CPGM1_LZ9MALIBU",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm1_lz9ventur.yaml",
+        "id": "SAE CPGM1_LZ9VENTUR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_075latsat.yaml",
+        "id": "SAE CPGM2_075LATSAT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07j35s1sa.yaml",
+        "id": "SAE CPGM2_07J35S1SA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07l61satv.yaml",
+        "id": "SAE CPGM2_07L61SATV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07l76full.yaml",
+        "id": "SAE CPGM2_07L76FULL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07l76truc.yaml",
+        "id": "SAE CPGM2_07L76TRUC",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07l92cadf.yaml",
+        "id": "SAE CPGM2_07L92CADF",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07l92full.yaml",
+        "id": "SAE CPGM2_07L92FULL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07lc9full.yaml",
+        "id": "SAE CPGM2_07LC9FULL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07le5g6.yaml",
+        "id": "SAE CPGM2_07LE5G6",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpgm2_07lh6_lc9.yaml",
+        "id": "SAE CPGM2_07LH6_LC9",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07lh6mids.yaml",
+        "id": "SAE CPGM2_07LH6MIDS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07ly2full.yaml",
+        "id": "SAE CPGM2_07LY2FULL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07ly2truc.yaml",
+        "id": "SAE CPGM2_07LY2TRUC",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07ly5lmgf.yaml",
+        "id": "SAE CPGM2_07LY5LMGF",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07ly6fltr.yaml",
+        "id": "SAE CPGM2_07LY6FLTR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07ly6hdft.yaml",
+        "id": "SAE CPGM2_07LY6HDFT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07ly6heav.yaml",
+        "id": "SAE CPGM2_07LY6HEAV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07ly7dual.yaml",
+        "id": "SAE CPGM2_07LY7DUAL",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07ly7g6au.yaml",
+        "id": "SAE CPGM2_07LY7G6AU",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07ly7sing.yaml",
+        "id": "SAE CPGM2_07LY7SING",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07ly7suzu.yaml",
+        "id": "SAE CPGM2_07LY7SUZU",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07lz4g6.yaml",
+        "id": "SAE CPGM2_07LZ4G6",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 18."
+      },
+      {
+        "file": "data/sae-cpgm2_07lz4g6se.yaml",
+        "id": "SAE CPGM2_07LZ4G6SE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_07lz8impa.yaml",
+        "id": "SAE CPGM2_07LZ8IMPA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08l61coba.yaml",
+        "id": "SAE CPGM2_08L61COBA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08l61hhr.yaml",
+        "id": "SAE CPGM2_08L61HHR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm2_08l92hmh2.yaml",
+        "id": "SAE CPGM2_08L92HMH2",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08latvue.yaml",
+        "id": "SAE CPGM2_08LATVUE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm2_08le5coba.yaml",
+        "id": "SAE CPGM2_08LE5COBA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08le5hhr.yaml",
+        "id": "SAE CPGM2_08LE5HHR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm2_08le5satv.yaml",
+        "id": "SAE CPGM2_08LE5SATV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08lfatahy.yaml",
+        "id": "SAE CPGM2_08LFATAHY",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08lh6saen.yaml",
+        "id": "SAE CPGM2_08LH6SAEN",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08lh8hmh3.yaml",
+        "id": "SAE CPGM2_08LH8HMH3",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08ll8trai.yaml",
+        "id": "SAE CPGM2_08LL8TRAI",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08llrcolo.yaml",
+        "id": "SAE CPGM2_08LLRCOLO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08llrhumm.yaml",
+        "id": "SAE CPGM2_08LLRHUMM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08lltcts.yaml",
+        "id": "SAE CPGM2_08LLTCTS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm2_08lltsts.yaml",
+        "id": "SAE CPGM2_08LLTSTS",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm2_08llvcolo.yaml",
+        "id": "SAE CPGM2_08LLVCOLO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08lnfcoba.yaml",
+        "id": "SAE CPGM2_08LNFCOBA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08lnfhhra.yaml",
+        "id": "SAE CPGM2_08LNFHHRA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08lnfhhrm.yaml",
+        "id": "SAE CPGM2_08LNFHHRM",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08ls3corv.yaml",
+        "id": "SAE CPGM2_08LS3CORV",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08ls3vett.yaml",
+        "id": "SAE CPGM2_08LS3VETT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08ls4buic.yaml",
+        "id": "SAE CPGM2_08LS4BUIC",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08ls4imgp.yaml",
+        "id": "SAE CPGM2_08LS4IMGP",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08ly7vue.yaml",
+        "id": "SAE CPGM2_08LY7VUE",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm2_08lz4g6au.yaml",
+        "id": "SAE CPGM2_08LZ4G6AU",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08lz4sat.yaml",
+        "id": "SAE CPGM2_08LZ4SAT",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm2_08lz9g6co.yaml",
+        "id": "SAE CPGM2_08LZ9G6CO",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08lzgimpa.yaml",
+        "id": "SAE CPGM2_08LZGIMPA",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 20."
+      },
+      {
+        "file": "data/sae-cpgm2_08malaur.yaml",
+        "id": "SAE CPGM2_08MALAUR",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      },
+      {
+        "file": "data/sae-cpgm2_08pontg6.yaml",
+        "id": "SAE CPGM2_08PONTG6",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39], '.', '_'] at line 1 char 19."
+      }
+    ],
+    "pruned": [],
+    "collisions": []
+  },
+  "lists_truncated": [
+    "unindexed"
+  ],
+  "started_at": "2026-12-25T19:30:06+00:00",
+  "finished_at": "2026-12-25T19:45:53+00:00",
+  "duration_seconds": 947.228,
+  "version": 1,
+  "dataset": "sae",
+  "repository": "relaton/relaton-data-sae",
+  "run_id": "51836594933",
+  "source_revision": "d022d58119032c3785a8ddc1cea2357214d91488",
+  "options": {
+    "output": ".",
+    "limit": null,
+    "resume": false,
+    "skip_existing": false,
+    "force": false,
+    "prune": true,
+    "workers": 4,
+    "delay": 0.5,
+    "rows_file": null,
+    "since": null,
+    "index_name": null,
+    "no_index": false,
+    "dry_run": false,
+    "extra": {},
+    "positionals": []
+  },
+  "http": {
+    "requests": 0,
+    "retries": 0,
+    "throttled": 0
+  },
+  "pacing": {
+    "gap": 0.5,
+    "requests": 0,
+    "slept": 0.0,
+    "throttle_rounds": 0,
+    "throttled": 0,
+    "gave_up": false
+  }
+}
