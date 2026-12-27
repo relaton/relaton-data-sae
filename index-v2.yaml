@@ -3021,6 +3021,21 @@
   :file: data/sae-as101a.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '101'
+    year: '2014'
+    type:
+      abbr: AMSHHG
+    revision: A
+  :file: data/sae-amshhg101a.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '101'
+    year: '2007'
+    type:
+      abbr: AMSHHG
+  :file: data/sae-amshhg101.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '1010'
     year: '2012'
     type:
@@ -53340,6 +53355,15 @@
   :file: data/sae-j1812_201809.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '1812'
+    date:
+      year: 2007
+      month: 5
+    type:
+      abbr: J
+  :file: data/sae-j1812_200705.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '18121'
     year: '2012'
     type:
@@ -54291,6 +54315,14 @@
       abbr: AS
     revision: D
   :file: data/sae-as18280-1d.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '18280'
+    year: '2010'
+    type:
+      abbr: AS
+    revision: E
+  :file: data/sae-as18280e.yaml
 - :id:
     _type: pubid:sae:identifier
     number: 18280SUP1
@@ -66064,6 +66096,2785 @@
   :file: data/sae-j1999_198910.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: 1_075LATSAT
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_075latsat.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07CALJEEP
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_07caljeep.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07CALPAT
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_07calpat.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07EDGEMKX
+    year: '2006'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_07edgemkx.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07J35S1SA
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07j35s1sa.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07L61SATV
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07l61satv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07L76FULL
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07l76full.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07L76TRUC
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07l76truc.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07L92CADF
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07l92cadf.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07L92FULL
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07l92full.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LC9FULL
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07lc9full.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LE5G6
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07le5g6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LH6MIDS
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07lh6mids.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LH6_LC9
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07lh6_lc9.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LY2FULL
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07ly2full.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LY2TRUC
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07ly2truc.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LY5LMGF
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07ly5lmgf.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LY6FLTR
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07ly6fltr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LY6HDFT
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07ly6hdft.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LY6HEAV
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07ly6heav.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LY7DUAL
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07ly7dual.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LY7G6AU
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07ly7g6au.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LY7SING
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07ly7sing.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LY7SUZU
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07ly7suzu.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LZ4G6
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07lz4g6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LZ4G6SE
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07lz4g6se.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07LZ8IMPA
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_07lz8impa.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07MKZ
+    year: '2006'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_07mkz.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07MZDCX9
+    year: '2006'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_07mzdcx9.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07SEBAVG
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_07sebavg.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_07SHELBYG
+    year: '2006'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_07shelbyg.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_082.4LI4
+    year: '2007'
+    type:
+      abbr: CPDC
+  :file: data/sae-cpdc1_082-4li4.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_088.4LV10
+    year: '2007'
+    type:
+      abbr: CPDC
+  :file: data/sae-cpdc1_088-4lv10.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08L61COBA
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08l61coba.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08L61HHR
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08l61hhr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08L92HMH2
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08l92hmh2.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LATVUE
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08latvue.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LE5COBA
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08le5coba.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LE5HHR
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08le5hhr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LE5SATV
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08le5satv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LE5SOLS
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08le5sols.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LFATAHY
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08lfatahy.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LH6SAEN
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08lh6saen.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LH8HMH3
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08lh8hmh3.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LL8TRAI
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08ll8trai.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LLRCOLO
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08llrcolo.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LLRHUMM
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08llrhumm.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LLTCTS
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08lltcts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LLTSTS
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08lltsts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LLVCOLO
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08llvcolo.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LNFCOB
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08lnfcob.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LNFCOBA
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08lnfcoba.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LNFHHRA
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08lnfhhra.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LNFHHRM
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08lnfhhrm.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LS3CORV
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08ls3corv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LS3VETT
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08ls3vett.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LS4BUIC
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08ls4buic.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LS4IMGP
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08ls4imgp.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LY7VUE
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08ly7vue.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LZ4G6AU
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08lz4g6au.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LZ4SAT
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08lz4sat.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LZ9G6CO
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08lz9g6co.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08LZGIMPA
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08lzgimpa.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08MALAUR
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08malaur.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08PONTG6
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08pontg6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08SATVUE
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_08satvue.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_08TAURUS
+    year: '2007'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_08taurus.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09CADCTSV
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_09cadctsv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09ESCAPE
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_09escape.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09EXPSPTR
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_09expsptr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09F150
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_09f150.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09F15054
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_09f15054.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09F150FFV
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_09f150ffv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09FLEX
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_09flex.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09LAPCOBA
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_09lapcoba.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09LE8HHR
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_09le8hhr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09LE8HHR2
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_09le8hhr2.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09LE9HHR
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_09le9hhr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09LE9HHRE
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_09le9hhre.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09LGDCHIM
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_09lgdchim.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09LGDLZ9B
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_09lgdlz9b.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09LMKSPRE
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_09lmkspre.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09LMKSV6
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_09lmksv6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09LS9CORV
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_09ls9corv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09LZE4FEP
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_09lze4fep.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09LZELZ4P
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_09lzelz4p.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09MYCHATX
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_09mychatx.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09MYCHMTX
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_09mychmtx.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_09MYHDRAM
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_09myhdram.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10BLACALL
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10blacall.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10BLALAWD
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10blalawd.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10CADCTSS
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10cadctss.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10CADCWAG
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10cadcwag.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10CADSAAB
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10cadsaab.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10CADSTS
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10cadsts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10CAMARO
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10camaro.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10CAMERO
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10camero.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10CGSSBE
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10cgssbe.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10CHEVCAM
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10chevcam.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10CHSSTY
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10chssty.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10CHTYAS
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10chtyas.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10E0G6MA
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10e0g6ma.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10EQUTERR
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10equterr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10FIAT
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_10fiat.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10FUSION
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_10fusion.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10FUSN
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_10fusn.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10G6MAEC
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10g6maec.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10GT500MS
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_10gt500ms.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10H3CC
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10h3cc.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10IHDFVES
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10ihdfves.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10ILGHHDS
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10ilghhds.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10LAALFWD
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10laalfwd.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10LAFBUIC
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10lafbuic.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10LAFCHGM
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10lafchgm.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10LF1CTS
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10lf1cts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10MMFLEX
+    year: '2009'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_10mmflex.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10MMFLTAU
+    year: '2009'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_10mmfltau.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10TAURSHO
+    year: '2009'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_10taursho.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10TYASBEX
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10tyasbex.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10TYESSHY
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10tyesshy.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10VANEXSA
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10vanexsa.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10VANGR10
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10vangr10.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_10VANLS10
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_10vanls10.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11CAPTIVA
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_11captiva.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11CHCRUZ
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_11chcruz.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11CHEVOLT
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_11chevolt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11CHSILHD
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_11chsilhd.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11CRUZGCV
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_11cruzgcv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11CTSCOUP
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_11ctscoup.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11DCHALL
+    year: '2010'
+    type:
+      abbr: CPDC
+  :file: data/sae-cpdc1_11dchall.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11DODCHAL
+    year: '2010'
+    type:
+      abbr: CPDC
+  :file: data/sae-cpdc1_11dodchal.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11FDF150
+    year: '2010'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_11fdf150.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11FEDGE
+    year: '2010'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_11fedge.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11FF150
+    year: '2010'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_11ff150.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11FX850
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_11fx850.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11HDTRSS
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_11hdtrss.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11JEEPGC
+    year: '2010'
+    type:
+      abbr: CPDC
+  :file: data/sae-cpdc1_11jeepgc.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11LF1CTS
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_11lf1cts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11LNMKX
+    year: '2010'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_11lnmkx.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11MST91RO
+    year: '2010'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_11mst91ro.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11MUST91R
+    year: '2009'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_11must91r.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11MUST95R
+    year: '2009'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_11must95r.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11MUST98R
+    year: '2010'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_11must98r.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11SHMSTGT
+    year: '2010'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_11shmstgt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11SILHDSI
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_11silhdsi.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11SILSIEH
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_11silsieh.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11SUPDUTY
+    year: '2010'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_11supduty.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11TSYSCE
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_11tsysce.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_11VETTEZ
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_11vettez.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12BLACROS
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_12blacros.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12BREGGS
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_12breggs.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12BVERANO
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_12bverano.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12CADCTS
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_12cadcts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12CADSRX
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_12cadsrx.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12CAMZL1
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_12camzl1.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12CHEVCAM
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_12chevcam.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12DCC300C
+    year: '2011'
+    type:
+      abbr: CPDC
+  :file: data/sae-cpdc1_12dcc300c.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FD6717
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fd6717.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FD71113
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fd71113.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FD73169
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fd73169.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FD75037
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fd75037.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FD75076
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fd75076.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FD75116
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fd75116.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FD79115
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fd79115.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FD85123
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fd85123.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FIAT500
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_12fiat500.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FR54131
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fr54131.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FR60031
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fr60031.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FR65122
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fr65122.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FR69122
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fr69122.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FR73022
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fr73022.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FS48128
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fs48128.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FS54128
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fs54128.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FS60028
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fs60028.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FS65120
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fs65120.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FS69120
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fs69120.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FS73019
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fs73019.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FX48129
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fx48129.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FX54129
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fx54129.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FX60029
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fx60029.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FX65124
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fx65124.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FX69123
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fx69123.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FX73024
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fx73024.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FX75113
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fx75113.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FX751DF
+    year: '2012'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fx751df.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FX80112
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fx80112.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FX801DF
+    year: '2012'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fx801df.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FX85099
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fx85099.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FX850DF
+    year: '2012'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fx850df.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FX850LP
+    year: '2012'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fx850lp.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FX92116
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fx92116.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FX92139
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fx92139.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FXT0012
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fxt0012.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12FXT0028
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_12fxt0028.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12IMPALA
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_12impala.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12IMPCIV
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_12impciv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12JGCHER
+    year: '2011'
+    type:
+      abbr: CPDC
+  :file: data/sae-cpdc1_12jgcher.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12MYBCEAS
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_12mybceas.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12ORLANDO
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_12orlando.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12SONICAT
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_12sonicat.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_12SONICMT
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_12sonicmt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13BVERANO
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_13bverano.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13DART
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_13dart.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13DART14
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_13dart14.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13DART24
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_13dart24.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13DSRAM
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_13dsram.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13ESCAPE
+    year: '2012'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_13escape.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13FFLEX
+    year: '2012'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_13fflex.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13HEVFUS
+    year: '2012'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_13hevfus.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13HFLFXCA
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_13hflfxca.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13LCVMALI
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_13lcvmali.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13LFXATS
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_13lfxats.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13LFXEQU
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_13lfxequ.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13LTGCADA
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_13ltgcada.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13LTGMAL
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_13ltgmal.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13MKSTFF
+    year: '2012'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_13mkstff.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13MUSTANG
+    year: '2012'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_13mustang.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13MYCAD
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_13mycad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13MYELANT
+    year: '2013'
+    type:
+      abbr: CPHY
+  :file: data/sae-cphy1_13myelant.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13MYGENES
+    year: '2013'
+    type:
+      abbr: CPHY
+  :file: data/sae-cphy1_13mygenes.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13MYSPARK
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_13myspark.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13MYVIPER
+    year: '2012'
+    type:
+      abbr: CPCG
+  :file: data/sae-cpcg1_13myviper.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13RAM1500
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_13ram1500.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_13TAURREG
+    year: '2012'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_13taurreg.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_1415PICK
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_1415pick.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14CADXTS
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14cadxts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14CHRYKL
+    year: '2014'
+    type:
+      abbr: CPCG
+  :file: data/sae-cpcg1_14chrykl.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14ILS7CAM
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14ils7cam.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14L83E10
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14l83e10.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14L83E85
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14l83e85.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14LF3CAD
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14lf3cad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14LF3CTS
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14lf3cts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14LFXBLAC
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14lfxblac.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14LFXCTS
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14lfxcts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14LFXIMPA
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14lfximpa.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14LGHEXP
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14lghexp.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14LKWMALI
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14lkwmali.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14LT1CORV
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14lt1corv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14LT1NPPC
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14lt1nppc.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14LTGCAD
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14ltgcad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14LTGMAL
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14ltgmal.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14LV385
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14lv385.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14LV3SILV
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14lv3silv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14MYIMPAL
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_14myimpal.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14MYRAM
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_14myram.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14RAMPICK
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_14rampick.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_14YFSONAT
+    year: '2013'
+    type:
+      abbr: CPHY
+  :file: data/sae-cphy1_14yfsonat.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15CHSRT
+    year: '2014'
+    type:
+      abbr: CPCG
+  :file: data/sae-cpcg1_15chsrt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15COLORAD
+    year: '2014'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_15colorad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15DODSRT
+    year: '2014'
+    type:
+      abbr: CPCG
+  :file: data/sae-cpcg1_15dodsrt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15EDGEST
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_15edgest.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15EDGETRA
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_15edgetra.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15F150E85
+    year: '2014'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_15f150e85.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15F150REG
+    year: '2014'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_15f150reg.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15FS730V
+    year: '2014'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_15fs730v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15JEEPSRT
+    year: '2014'
+    type:
+      abbr: CPCG
+  :file: data/sae-cpcg1_15jeepsrt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15LFRICNG
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_15lfricng.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15LFRIPON
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_15lfripon.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15LFXCOCA
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_15lfxcoca.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15LFXTRUC
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_15lfxtruc.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15LINMKC
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_15linmkc.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15LT4CORV
+    year: '2014'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_15lt4corv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15MKCTR
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_15mkctr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15MUSTAUT
+    year: '2014'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_15mustaut.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15MUSTG91
+    year: '2014'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_15mustg91.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15MUSTG98
+    year: '2014'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_15mustg98.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15MUSTMAN
+    year: '2014'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_15mustman.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15S10E100
+    year: '2014'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_15s10e100.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15S10E22
+    year: '2014'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_15s10e22.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_15VIPER
+    year: '2014'
+    type:
+      abbr: CPCG
+  :file: data/sae-cpcg1_15viper.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16CHCAMA
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16chcama.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16EXPLO
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_16explo.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16EXPTR
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_16exptr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16FOCSTEA
+    year: '2015'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_16focstea.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16FOCTRAN
+    year: '2015'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_16foctran.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16FX651VE
+    year: '2016'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_16fx651ve.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16FX691VE
+    year: '2016'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_16fx691ve.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16FX730VE
+    year: '2016'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_16fx730ve.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16JPDUR
+    year: '2017'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_16jpdur.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16LCVIMPA
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16lcvimpa.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16LCVMAL
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16lcvmal.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16LE2CRUZ
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16le2cruz.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16LE2ENCO
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16le2enco.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16LF4ATSV
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16lf4atsv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16LFVMALI
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16lfvmali.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16LGWCAD
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16lgwcad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16LGXCAD
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16lgxcad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16LGXCAM
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16lgxcam.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16LGXCT6
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16lgxct6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16LT4CTS
+    year: '2014'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16lt4cts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16LTGCAMA
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16ltgcama.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16MX775V
+    year: '2016'
+    type:
+      abbr: CPYM
+  :file: data/sae-cpym1_16mx775v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16MX800V
+    year: '2016'
+    type:
+      abbr: CPYM
+  :file: data/sae-cpym1_16mx800v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16MX825V
+    year: '2016'
+    type:
+      abbr: CPYM
+  :file: data/sae-cpym1_16mx825v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16OPELCAS
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16opelcas.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16OPELMAL
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16opelmal.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16SAVEXP
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16savexp.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16SILVSIE
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16silvsie.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16SPKMR7
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16spkmr7.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16SPKMR8
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_16spkmr8.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_16TRANSCO
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_16transco.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17ALFAROM
+    year: '2016'
+    type:
+      abbr: CPMS
+  :file: data/sae-cpms1_17alfarom.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17BULACR
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_17bulacr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17CADXT5
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_17cadxt5.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17FESCAPE
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_17fescape.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17FFUSION
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_17ffusion.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17FORDGT
+    year: '2017'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_17fordgt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17FT651V
+    year: '2017'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_17ft651v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17FT691V
+    year: '2017'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_17ft691v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17FT730V
+    year: '2017'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_17ft730v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17FX801V
+    year: '2016'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_17fx801v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17FX850V
+    year: '2016'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_17fx850v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17GMCCAN
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_17gmccan.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17L3AVOLT
+    year: '2017'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_17l3avolt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17LCVACAD
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_17lcvacad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17LCVBENV
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_17lcvbenv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17LGXACAD
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_17lgxacad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17LT4CAMA
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_17lt4cama.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17MX800V
+    year: '2017'
+    type:
+      abbr: CPYM
+  :file: data/sae-cpym1_17mx800v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_17MX825V
+    year: '2017'
+    type:
+      abbr: CPYM
+  :file: data/sae-cpym1_17mx825v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_18BSGWRAN
+    year: '2017'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_18bsgwran.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_18CHVEQU
+    year: '2017'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_18chvequ.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_18DCHCR
+    year: '2017'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_18dchcr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_18DEM100
+    year: '2017'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_18dem100.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_18DSRTDEM
+    year: '2017'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_18dsrtdem.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_18JTRACKH
+    year: '2017'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_18jtrackh.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_18JWRANG
+    year: '2017'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_18jwrang.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_18LFYTRBU
+    year: '2017'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_18lfytrbu.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_18LGXREGA
+    year: '2017'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_18lgxrega.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_18LHNLACR
+    year: '2017'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_18lhnlacr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_18LYXEQUT
+    year: '2017'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_18lyxequt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_18MUSGT91
+    year: '2018'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_18musgt91.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_18MUSGT98
+    year: '2018'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd1_18musgt98.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19BV
+    year: '2018'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_19bv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19CARLINE
+    year: '2018'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_19carline.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19CHALLHO
+    year: '2018'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_19challho.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19DODCHHM
+    year: '2018'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_19dodchhm.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19DTRAM
+    year: '2018'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_19dtram.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19DTRAMBS
+    year: '2018'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_19dtrambs.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19FXT00V
+    year: '2018'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_19fxt00v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19FXT00V6
+    year: '2019'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_19fxt00v6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19L82SILV
+    year: '2018'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_19l82silv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19L87T1XX
+    year: '2018'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_19l87t1xx.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19LGXBLAZ
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_19lgxblaz.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19LM2SILV
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_19lm2silv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19LSYCAD
+    year: '2018'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_19lsycad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19LT5CORV
+    year: '2018'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_19lt5corv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19LTACT6
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_19ltact6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19LTACT6V
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_19ltact6v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19LV3SILV
+    year: '2018'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_19lv3silv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19MX825VE
+    year: '2020'
+    type:
+      abbr: CPYM
+  :file: data/sae-cpym1_19mx825ve.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19RAM
+    year: '2018'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_19ram.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_19SILVSIE
+    year: '2018'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_19silvsie.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_20ACABLZ
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_20acablz.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_20CADCT4P
+    year: '2020'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_20cadct4p.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_20CADCT4V
+    year: '2020'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_20cadct4v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_20CADXT6
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_20cadxt6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_20DODCHRG
+    year: '2019'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_20dodchrg.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_20FX730V
+    year: '2020'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_20fx730v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_20L8TSILV
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_20l8tsilv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_20LIHENCO
+    year: '2020'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_20lihenco.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_20LSYCAD
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_20lsycad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_20LT2CORN
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_20lt2corn.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_20LT2CORS
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_20lt2cors.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_21JEEPRUB
+    year: '2021'
+    type:
+      abbr: CPST
+  :file: data/sae-cpst1_21jeeprub.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_21RAMTRX
+    year: '2021'
+    type:
+      abbr: CPST
+  :file: data/sae-cpst1_21ramtrx.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_22WSGRWAG
+    year: '2021'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_22wsgrwag.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_23DCHALSR
+    year: '2023'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_23dchalsr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_23DODSR85
+    year: '2023'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc1_23dodsr85.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_23FT730V
+    year: '2023'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_23ft730v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_23FX781A
+    year: '2022'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_23fx781a.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_23FX820A
+    year: '2022'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw1_23fx820a.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_8.3LV10
+    year: '2005'
+    type:
+      abbr: CPDC
+  :file: data/sae-cpdc1_8-3lv10.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_DW10AVEO
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_dw10aveo.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_HHR
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_hhr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_L37
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_l37.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_L61COBALT
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_l61cobalt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_L61HHR
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_l61hhr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_L61MALIBU
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_l61malibu.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_L61SATURN
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_l61saturn.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_L92
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_l92.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_LATSATURN
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_latsaturn.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_LC3
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_lc3.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_LD8
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_ld8.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_LE5COBALT
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_le5cobalt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_LE5SATURN
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_le5saturn.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_LE5SOLSTI
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_le5solsti.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_LL8
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_ll8.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_LLRCOLORA
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_llrcolora.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_LLRHUMMER
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_llrhummer.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_LLVCOLORA
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_llvcolora.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_LS7
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_ls7.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_LZ4
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_lz4.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_LZ9G6
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_lz9g6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_LZ9IMPALA
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_lz9impala.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_LZ9MALIBU
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_lz9malibu.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 1_LZ9VENTUR
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm1_lz9ventur.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '2'
     year: '2016'
     type:
@@ -67363,6 +70174,15 @@
     type:
       abbr: J
   :file: data/sae-j2003_199210.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '2003'
+    date:
+      year: 2008
+      month: 6
+    type:
+      abbr: J
+  :file: data/sae-j2003_200806.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '2004'
@@ -75048,6 +77868,14 @@
   :file: data/sae-as21432c.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '21432'
+    year: '2015'
+    type:
+      abbr: AS
+    revision: B
+  :file: data/sae-as21432b.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '21434'
     year: '2021'
     type:
@@ -77398,6 +80226,14 @@
       abbr: AS
     revision: H
   :file: data/sae-as21916h.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '21916'
+    year: '2015'
+    type:
+      abbr: AS
+    revision: D
+  :file: data/sae-as21916d.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '21919'
@@ -79802,6 +82638,15 @@
   :file: data/sae-ams2222l.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '2222'
+    date:
+      year: 2007
+      month: 6
+    type:
+      abbr: J
+  :file: data/sae-j2222_200706.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '22227'
     year: '2014'
     type:
@@ -80254,6 +83099,15 @@
     type:
       abbr: J
   :file: data/sae-j2226_199804.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '2226'
+    date:
+      year: 2008
+      month: 6
+    type:
+      abbr: J
+  :file: data/sae-j2226_200806.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '2227'
@@ -83948,6 +86802,14 @@
   :file: data/sae-ams2263f.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '2263'
+    year: '2007'
+    type:
+      abbr: MAM
+    revision: B
+  :file: data/sae-mam2263b.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '2264'
     date:
       year: 2014
@@ -86606,6 +89468,33 @@
   :file: data/sae-as22759-49c.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '22759'
+    part: '12'
+    year: '2020'
+    type:
+      abbr: AS
+    revision: A
+  :file: data/sae-as22759-12a.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '22759'
+    part: '14'
+    year: '2020'
+    type:
+      abbr: AS
+    revision: A
+  :file: data/sae-as22759-14a.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '22759'
+    part: '88'
+    year: '2007'
+    type:
+      abbr: AS
+    revision: B
+  :file: data/sae-as22759-88b.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '2276'
     date:
       year: 1998
@@ -88235,6 +91124,14 @@
   :file: data/sae-ams2304d.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '2304'
+    year: '2007'
+    type:
+      abbr: MAM
+    revision: C
+  :file: data/sae-mam2304c.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '2305'
     date:
       year: 2017
@@ -89733,6 +92630,14 @@
       abbr: AS
     revision: E
   :file: data/sae-as23190-4e.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '23190'
+    year: '2008'
+    type:
+      abbr: AS
+    amendment: '3'
+  :file: data/sae-as23190_a3.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '232'
@@ -97520,6 +100425,14 @@
     type:
       abbr: J
   :file: data/sae-j2438_202308.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '2438'
+    year: '2007'
+    type:
+      abbr: AMS
+    revision: C
+  :file: data/sae-ams2438c.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '2439'
@@ -107228,6 +110141,14 @@
   :file: data/sae-uscar26-1.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '26.1'
+    part: '96'
+    year: '1997'
+    type:
+      abbr: Z
+  :file: data/sae-z26-1-96.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '260'
     date:
       year: 1997
@@ -116666,6 +119587,14 @@
   :file: data/sae-ams2770r.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '2770'
+    year: '2014'
+    type:
+      abbr: AMS
+    revision: L
+  :file: data/sae-ams2770l.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '2771'
     year: '2013'
     type:
@@ -123118,6 +126047,14 @@
   :file: data/sae-as29512.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '29512'
+    year: '2009'
+    type:
+      abbr: AS
+    revision: A
+  :file: data/sae-as29512a.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '29513'
     year: '2021'
     type:
@@ -123799,6 +126736,15 @@
   :file: data/sae-as29600d.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '29600'
+    part: '23'
+    year: '2020'
+    type:
+      abbr: AS
+    revision: A
+  :file: data/sae-as29600-23a.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '29602'
     year: '2012'
     type:
@@ -123828,6 +126774,13 @@
       abbr: AS
     revision: B
   :file: data/sae-as29606b.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '29606'
+    year: '2014'
+    type:
+      abbr: AS
+  :file: data/sae-as29606.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '29609'
@@ -124801,6 +127754,2764 @@
     type:
       abbr: J
   :file: data/sae-j2999_202604.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_075LATSAT
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_075latsat.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07CALJEEP
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_07caljeep.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07CALPAT
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_07calpat.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07EDGEMKX
+    year: '2006'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_07edgemkx.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07J35S1SA
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07j35s1sa.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07L61SATV
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07l61satv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07L76FULL
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07l76full.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07L76TRUC
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07l76truc.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07L92CADF
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07l92cadf.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07L92FULL
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07l92full.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LC9FULL
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07lc9full.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LE5G6
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07le5g6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LH6MIDS
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07lh6mids.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LH6_LC9
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07lh6_lc9.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LY2FULL
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07ly2full.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LY2TRUC
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07ly2truc.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LY5LMGF
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07ly5lmgf.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LY6FLTR
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07ly6fltr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LY6HDFT
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07ly6hdft.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LY6HEAV
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07ly6heav.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LY7DUAL
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07ly7dual.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LY7G6AU
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07ly7g6au.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LY7SING
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07ly7sing.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LY7SUZU
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07ly7suzu.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LZ4G6
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07lz4g6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LZ4G6SE
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07lz4g6se.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07LZ8IMPA
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_07lz8impa.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07MKZ
+    year: '2006'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_07mkz.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07MZDCX9
+    year: '2006'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_07mzdcx9.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07SEBAVG
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_07sebavg.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_07SHELBYG
+    year: '2006'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_07shelbyg.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_082.4LI4
+    year: '2007'
+    type:
+      abbr: CPDC
+  :file: data/sae-cpdc2_082-4li4.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_088.4LV10
+    year: '2007'
+    type:
+      abbr: CPDC
+  :file: data/sae-cpdc2_088-4lv10.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08L61COBA
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08l61coba.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08L61HHR
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08l61hhr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08L92HMH2
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08l92hmh2.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LATVUE
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08latvue.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LE5COBA
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08le5coba.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LE5HHR
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08le5hhr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LE5SATV
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08le5satv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LFATAHY
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08lfatahy.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LH6SAEN
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08lh6saen.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LH8HMH3
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08lh8hmh3.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LL8TRAI
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08ll8trai.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LLRCOLO
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08llrcolo.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LLRHUMM
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08llrhumm.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LLTCTS
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08lltcts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LLTSTS
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08lltsts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LLVCOLO
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08llvcolo.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LNFCOBA
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08lnfcoba.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LNFHHRA
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08lnfhhra.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LNFHHRM
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08lnfhhrm.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LS3CORV
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08ls3corv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LS3VETT
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08ls3vett.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LS4BUIC
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08ls4buic.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LS4IMGP
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08ls4imgp.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LY7VUE
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08ly7vue.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LZ4G6AU
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08lz4g6au.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LZ4SAT
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08lz4sat.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LZ9G6CO
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08lz9g6co.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08LZGIMPA
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08lzgimpa.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08MALAUR
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08malaur.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08PONTG6
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08pontg6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08SATVUE
+    year: '2007'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_08satvue.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_08TAURUS
+    year: '2007'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_08taurus.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09CADCTSV
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_09cadctsv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09ESCAPE
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_09escape.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09EXPSPTR
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_09expsptr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09F150
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_09f150.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09F15054
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_09f15054.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09F150FFV
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_09f150ffv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09FLEX
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_09flex.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09LAPCOBA
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_09lapcoba.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09LE8HHR
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_09le8hhr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09LE8HHR2
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_09le8hhr2.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09LE9HHR
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_09le9hhr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09LE9HHRE
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_09le9hhre.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09LGDCHIM
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_09lgdchim.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09LGDLZ9B
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_09lgdlz9b.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09LMKSPRE
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_09lmkspre.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09LMKSV6
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_09lmksv6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09LS9CORV
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_09ls9corv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09LZE4FEP
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_09lze4fep.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09LZELZ4P
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_09lzelz4p.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09MYCHATX
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_09mychatx.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09MYCHMTX
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_09mychmtx.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_09MYHDRAM
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_09myhdram.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10BLACALL
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10blacall.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10BLALAWD
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10blalawd.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10CADCTSS
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10cadctss.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10CADCWAG
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10cadcwag.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10CADSAAB
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10cadsaab.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10CADSTS
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10cadsts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10CAMARO
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10camaro.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10CAMERO
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10camero.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10CGSSBE
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10cgssbe.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10CHEVCAM
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10chevcam.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10CHSSTY
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10chssty.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10CHTYAS
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10chtyas.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10E0G6MA
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10e0g6ma.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10EQUTERR
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10equterr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10FIAT
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_10fiat.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10FUSION
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_10fusion.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10FUSN
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_10fusn.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10G6MAEC
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10g6maec.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10GT500MS
+    year: '2008'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_10gt500ms.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10H3CC
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10h3cc.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10IHDFVES
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10ihdfves.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10ILGHHDS
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10ilghhds.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10LAALFWD
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10laalfwd.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10LAFBUIC
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10lafbuic.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10LAFCHGM
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10lafchgm.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10LF1CTS
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10lf1cts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10MMFLEX
+    year: '2009'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_10mmflex.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10MMFLTAU
+    year: '2009'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_10mmfltau.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10TAURSHO
+    year: '2009'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_10taursho.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10TYASBEX
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10tyasbex.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10TYESSHY
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10tyesshy.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10VANEXSA
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10vanexsa.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10VANGR10
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10vangr10.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_10VANLS10
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_10vanls10.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11CAPTIVA
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_11captiva.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11CHCRUZ
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_11chcruz.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11CHEVOLT
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_11chevolt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11CHSILHD
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_11chsilhd.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11CRUZGCV
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_11cruzgcv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11CTSCOUP
+    year: '2008'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_11ctscoup.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11DCHALL
+    year: '2010'
+    type:
+      abbr: CPDC
+  :file: data/sae-cpdc2_11dchall.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11DODCHAL
+    year: '2010'
+    type:
+      abbr: CPDC
+  :file: data/sae-cpdc2_11dodchal.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11FDF150
+    year: '2010'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_11fdf150.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11FEDGE
+    year: '2010'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_11fedge.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11FF150
+    year: '2010'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_11ff150.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11FX850
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_11fx850.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11HDTRSS
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_11hdtrss.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11JEEPGC
+    year: '2010'
+    type:
+      abbr: CPDC
+  :file: data/sae-cpdc2_11jeepgc.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11LF1CTS
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_11lf1cts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11LNMKX
+    year: '2010'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_11lnmkx.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11MST91RO
+    year: '2010'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_11mst91ro.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11MUST91R
+    year: '2009'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_11must91r.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11MUST95R
+    year: '2009'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_11must95r.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11MUST98R
+    year: '2010'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_11must98r.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11SHMSTGT
+    year: '2010'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_11shmstgt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11SILHDSI
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_11silhdsi.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11SILSIEH
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_11silsieh.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11SUPDUTY
+    year: '2010'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_11supduty.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11TSYSCE
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_11tsysce.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_11VETTEZ
+    year: '2010'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_11vettez.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12BLACROS
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_12blacros.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12BREGGS
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_12breggs.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12BVERANO
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_12bverano.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12CADCTS
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_12cadcts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12CADSRX
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_12cadsrx.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12CAMZL1
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_12camzl1.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12CHEVCAM
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_12chevcam.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12DCC300C
+    year: '2011'
+    type:
+      abbr: CPDC
+  :file: data/sae-cpdc2_12dcc300c.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FD6717
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fd6717.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FD71113
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fd71113.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FD73169
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fd73169.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FD75037
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fd75037.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FD75076
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fd75076.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FD75116
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fd75116.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FD79115
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fd79115.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FD85123
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fd85123.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FIAT500
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_12fiat500.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FR54131
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fr54131.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FR60031
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fr60031.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FR65122
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fr65122.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FR69122
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fr69122.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FR73022
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fr73022.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FS48128
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fs48128.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FS54128
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fs54128.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FS60028
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fs60028.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FS65120
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fs65120.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FS69120
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fs69120.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FS73019
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fs73019.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FX48129
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fx48129.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FX54129
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fx54129.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FX60029
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fx60029.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FX65124
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fx65124.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FX69123
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fx69123.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FX73024
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fx73024.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FX75113
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fx75113.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FX751DF
+    year: '2012'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fx751df.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FX80112
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fx80112.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FX801DF
+    year: '2012'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fx801df.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FX85099
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fx85099.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FX850DF
+    year: '2012'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fx850df.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FX850LP
+    year: '2012'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fx850lp.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FX92116
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fx92116.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FX92139
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fx92139.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FXT0012
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fxt0012.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12FXT0028
+    year: '2011'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_12fxt0028.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12IMPALA
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_12impala.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12IMPCIV
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_12impciv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12JGCHER
+    year: '2011'
+    type:
+      abbr: CPDC
+  :file: data/sae-cpdc2_12jgcher.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12MYBCEAS
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_12mybceas.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12ORLANDO
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_12orlando.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12SONICAT
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_12sonicat.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_12SONICMT
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_12sonicmt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13BVERANO
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_13bverano.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13DART
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_13dart.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13DART14
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_13dart14.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13DART24
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_13dart24.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13DSRAM
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_13dsram.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13ESCAPE
+    year: '2012'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_13escape.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13FFLEX
+    year: '2012'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_13fflex.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13HEVFUS
+    year: '2012'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_13hevfus.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13HFLFXCA
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_13hflfxca.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13LCVMALI
+    year: '2011'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_13lcvmali.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13LFXATS
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_13lfxats.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13LFXEQU
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_13lfxequ.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13LTGCADA
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_13ltgcada.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13LTGMAL
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_13ltgmal.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13MKSTFF
+    year: '2012'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_13mkstff.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13MUSTANG
+    year: '2012'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_13mustang.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13MYCAD
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_13mycad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13MYELANT
+    year: '2013'
+    type:
+      abbr: CPHY
+  :file: data/sae-cphy2_13myelant.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13MYGENES
+    year: '2013'
+    type:
+      abbr: CPHY
+  :file: data/sae-cphy2_13mygenes.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13MYSPARK
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_13myspark.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13MYVIPER
+    year: '2012'
+    type:
+      abbr: CPCG
+  :file: data/sae-cpcg2_13myviper.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13RAM1500
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_13ram1500.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_13TAURREG
+    year: '2012'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_13taurreg.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_1415PICK
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_1415pick.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14CADXTS
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14cadxts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14CHRYKL
+    year: '2014'
+    type:
+      abbr: CPCG
+  :file: data/sae-cpcg2_14chrykl.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14ILS7CAM
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14ils7cam.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14L83E10
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14l83e10.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14L83E85
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14l83e85.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14LF3CAD
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14lf3cad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14LF3CTS
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14lf3cts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14LFXBLAC
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14lfxblac.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14LFXCTS
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14lfxcts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14LFXIMPA
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14lfximpa.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14LGHEXP
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14lghexp.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14LKWMALI
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14lkwmali.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14LT1CORV
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14lt1corv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14LT1NPPC
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14lt1nppc.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14LTGCAD
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14ltgcad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14LTGMAL
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14ltgmal.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14LV385
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14lv385.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14LV3SILV
+    year: '2013'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14lv3silv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14MYIMPAL
+    year: '2012'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_14myimpal.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14MYRAM
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_14myram.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14RAMPICK
+    year: '2014'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_14rampick.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_14YFSONAT
+    year: '2013'
+    type:
+      abbr: CPHY
+  :file: data/sae-cphy2_14yfsonat.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15CHSRT
+    year: '2014'
+    type:
+      abbr: CPCG
+  :file: data/sae-cpcg2_15chsrt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15COLORAD
+    year: '2014'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_15colorad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15DODSRT
+    year: '2014'
+    type:
+      abbr: CPCG
+  :file: data/sae-cpcg2_15dodsrt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15EDGEST
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_15edgest.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15EDGETRA
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_15edgetra.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15F150E85
+    year: '2014'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_15f150e85.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15F150REG
+    year: '2014'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_15f150reg.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15FS730V
+    year: '2014'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_15fs730v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15JEEPSRT
+    year: '2014'
+    type:
+      abbr: CPCG
+  :file: data/sae-cpcg2_15jeepsrt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15LFRICNG
+    year: '2014'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_15lfricng.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15LFRIPON
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_15lfripon.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15LFXCOCA
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_15lfxcoca.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15LFXTRUC
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_15lfxtruc.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15LINMKC
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_15linmkc.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15LT4CORV
+    year: '2014'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_15lt4corv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15MKCTR
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_15mkctr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15MUSTAUT
+    year: '2014'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_15mustaut.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15MUSTG91
+    year: '2014'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_15mustg91.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15MUSTG98
+    year: '2014'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_15mustg98.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15MUSTMAN
+    year: '2014'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_15mustman.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15S10E100
+    year: '2014'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_15s10e100.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15S10E22
+    year: '2014'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_15s10e22.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_15VIPER
+    year: '2014'
+    type:
+      abbr: CPCG
+  :file: data/sae-cpcg2_15viper.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16CHCAMA
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16chcama.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16EXPLO
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_16explo.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16EXPTR
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_16exptr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16FOCSTEA
+    year: '2015'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_16focstea.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16FOCTRAN
+    year: '2015'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_16foctran.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16FX651VE
+    year: '2016'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_16fx651ve.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16FX691VE
+    year: '2016'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_16fx691ve.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16FX730VE
+    year: '2016'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_16fx730ve.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16JPDUR
+    year: '2017'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_16jpdur.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16LCVIMPA
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16lcvimpa.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16LCVMAL
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16lcvmal.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16LE2CRUZ
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16le2cruz.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16LE2ENCO
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16le2enco.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16LF4ATSV
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16lf4atsv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16LFVMALI
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16lfvmali.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16LGWCAD
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16lgwcad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16LGXCAD
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16lgxcad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16LGXCAM
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16lgxcam.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16LGXCT6
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16lgxct6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16LT4CTS
+    year: '2014'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16lt4cts.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16LTGCAMA
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16ltgcama.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16MX775V
+    year: '2016'
+    type:
+      abbr: CPYM
+  :file: data/sae-cpym2_16mx775v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16MX800V
+    year: '2016'
+    type:
+      abbr: CPYM
+  :file: data/sae-cpym2_16mx800v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16MX825V
+    year: '2016'
+    type:
+      abbr: CPYM
+  :file: data/sae-cpym2_16mx825v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16OPELCAS
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16opelcas.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16OPELMAL
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16opelmal.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16SAVEXP
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16savexp.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16SILVSIE
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16silvsie.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16SPKMR7
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16spkmr7.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16SPKMR8
+    year: '2015'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_16spkmr8.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_16TRANSCO
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_16transco.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17ALFAROM
+    year: '2016'
+    type:
+      abbr: CPMS
+  :file: data/sae-cpms2_17alfarom.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17BULACR
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_17bulacr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17CADXT5
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_17cadxt5.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17FESCAPE
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_17fescape.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17FFUSION
+    year: '2016'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_17ffusion.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17FORDGT
+    year: '2017'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_17fordgt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17FT651V
+    year: '2017'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_17ft651v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17FT691V
+    year: '2017'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_17ft691v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17FT730V
+    year: '2017'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_17ft730v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17FX801V
+    year: '2016'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_17fx801v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17FX850V
+    year: '2016'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_17fx850v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17GMCCAN
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_17gmccan.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17L3AVOLT
+    year: '2017'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_17l3avolt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17LCVACAD
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_17lcvacad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17LCVBENV
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_17lcvbenv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17LGXACAD
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_17lgxacad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17LT4CAMA
+    year: '2016'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_17lt4cama.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17MX800V
+    year: '2017'
+    type:
+      abbr: CPYM
+  :file: data/sae-cpym2_17mx800v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_17MX825V
+    year: '2017'
+    type:
+      abbr: CPYM
+  :file: data/sae-cpym2_17mx825v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_18BSGWRAN
+    year: '2017'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_18bsgwran.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_18CHVEQU
+    year: '2017'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_18chvequ.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_18DCHCR
+    year: '2017'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_18dchcr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_18DEM100
+    year: '2017'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_18dem100.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_18DSRTDEM
+    year: '2017'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_18dsrtdem.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_18JTRACKH
+    year: '2017'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_18jtrackh.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_18JWRANG
+    year: '2017'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_18jwrang.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_18LFYTRBU
+    year: '2017'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_18lfytrbu.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_18LHNLACR
+    year: '2017'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_18lhnlacr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_18LYXEQUT
+    year: '2017'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_18lyxequt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_18MUSGT91
+    year: '2018'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_18musgt91.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_18MUSGT98
+    year: '2018'
+    type:
+      abbr: CPFD
+  :file: data/sae-cpfd2_18musgt98.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19BV
+    year: '2018'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_19bv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19CARLINE
+    year: '2018'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_19carline.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19CHALLHO
+    year: '2018'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_19challho.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19DODCHHM
+    year: '2018'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_19dodchhm.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19DTRAM
+    year: '2018'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_19dtram.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19DTRAMBS
+    year: '2018'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_19dtrambs.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19FXT00V
+    year: '2018'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_19fxt00v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19FXT00V6
+    year: '2019'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_19fxt00v6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19L82SILV
+    year: '2018'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_19l82silv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19L87T1XX
+    year: '2018'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_19l87t1xx.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19LGXBLAZ
+    year: '2018'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_19lgxblaz.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19LM2SILV
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_19lm2silv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19LSYCAD
+    year: '2018'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_19lsycad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19LT5CORV
+    year: '2018'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_19lt5corv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19LTACT6
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_19ltact6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19LTACT6V
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_19ltact6v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19LV3SILV
+    year: '2018'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_19lv3silv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19MX825VE
+    year: '2020'
+    type:
+      abbr: CPYM
+  :file: data/sae-cpym2_19mx825ve.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19RAM
+    year: '2018'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_19ram.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_19SILVSIE
+    year: '2018'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_19silvsie.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_20ACABLZ
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_20acablz.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_20CADCT4P
+    year: '2020'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_20cadct4p.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_20CADCT4V
+    year: '2020'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_20cadct4v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_20CADXT6
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_20cadxt6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_20DODCHRG
+    year: '2019'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_20dodchrg.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_20FX730V
+    year: '2020'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_20fx730v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_20L8TSILV
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_20l8tsilv.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_20LIHENCO
+    year: '2020'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_20lihenco.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_20LSYCAD
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_20lsycad.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_20LT2CORN
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_20lt2corn.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_20LT2CORS
+    year: '2019'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_20lt2cors.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_21JEEPRUB
+    year: '2021'
+    type:
+      abbr: CPST
+  :file: data/sae-cpst2_21jeeprub.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_21RAMTRX
+    year: '2021'
+    type:
+      abbr: CPST
+  :file: data/sae-cpst2_21ramtrx.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_22WSGRWAG
+    year: '2021'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_22wsgrwag.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_23DCHALSR
+    year: '2023'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_23dchalsr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_23DODSR85
+    year: '2023'
+    type:
+      abbr: CPFC
+  :file: data/sae-cpfc2_23dodsr85.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_23FT730V
+    year: '2023'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_23ft730v.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_23FX781A
+    year: '2022'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_23fx781a.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_23FX820A
+    year: '2022'
+    type:
+      abbr: CPKW
+  :file: data/sae-cpkw2_23fx820a.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_8.3LV10
+    year: '2005'
+    type:
+      abbr: CPDC
+  :file: data/sae-cpdc2_8-3lv10.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_DW10AVEO
+    year: '2009'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_dw10aveo.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_L37
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_l37.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_L61COBALT
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_l61cobalt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_L61HHR
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_l61hhr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_L61MALIBU
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_l61malibu.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_L61SATURN
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_l61saturn.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_L92
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_l92.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LATSATURN
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_latsaturn.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LC3
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_lc3.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LD8
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_ld8.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LE5COBALT
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_le5cobalt.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LE5HHR
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_le5hhr.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LE5SATURN
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_le5saturn.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LE5SOLSTI
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_le5solsti.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LL8
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_ll8.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LLRCOLORA
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_llrcolora.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LLRHUMMER
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_llrhummer.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LLVCOLORA
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_llvcolora.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LS7
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_ls7.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LZ4
+    year: '2006'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_lz4.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LZ9G6
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_lz9g6.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LZ9IMPALA
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_lz9impala.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LZ9MALIBU
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_lz9malibu.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: 2_LZ9VENTUR
+    year: '2005'
+    type:
+      abbr: CPGM
+  :file: data/sae-cpgm2_lz9ventur.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '3'
@@ -132583,6 +138294,14 @@
     type:
       abbr: J
   :file: data/sae-j3127_201910.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '3127'
+    year: '2014'
+    type:
+      abbr: AS
+    revision: B
+  :file: data/sae-as3127b.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '3128'
@@ -145902,6 +151621,14 @@
   :file: data/sae-ams3306a.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '3306'
+    year: '2014'
+    type:
+      abbr: AMS
+    revision: C
+  :file: data/sae-ams3306c.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '3307'
     year: '2014'
     type:
@@ -148697,6 +154424,14 @@
   :file: data/sae-j3356_202609.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '3356'
+    year: '2014'
+    type:
+      abbr: AMS
+    revision: F
+  :file: data/sae-ams3356f.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '33566'
     year: '2013'
     type:
@@ -150992,6 +156727,14 @@
       abbr: AS
     revision: B
   :file: data/sae-as3397b.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '3397'
+    year: '2015'
+    type:
+      abbr: AS
+    revision: A
+  :file: data/sae-as3397a.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '3398'
@@ -154300,6 +160043,14 @@
     type:
       abbr: AS
   :file: data/sae-as3493.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '3493'
+    year: '2014'
+    type:
+      abbr: AS
+    revision: A
+  :file: data/sae-as3493a.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '3494'
@@ -174215,6 +179966,21 @@
   :file: data/sae-as390.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '390'
+    year: '2003'
+    type:
+      abbr: AMSLP
+    revision: A
+  :file: data/sae-amslp390a.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '390'
+    year: '2000'
+    type:
+      abbr: AMSLP
+  :file: data/sae-amslp390.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '3901'
     part: '10'
     year: '2014'
@@ -179476,6 +185242,21 @@
   :file: data/sae-as391a.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '391'
+    year: '2011'
+    type:
+      abbr: AMSLP
+    revision: A
+  :file: data/sae-amslp391a.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '391'
+    year: '1999'
+    type:
+      abbr: AMSLP
+  :file: data/sae-amslp391.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '3911'
     year: '1996'
     type:
@@ -180813,6 +186594,14 @@
     type:
       abbr: J
   :file: data/sae-j4000_202104.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '4000'
+    year: '2014'
+    type:
+      abbr: AMS
+    revision: F
+  :file: data/sae-ams4000f.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '4001'
@@ -182981,6 +188770,14 @@
   :file: data/sae-ams4025p.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '4025'
+    year: '2008'
+    type:
+      abbr: AMS
+    revision: L
+  :file: data/sae-ams4025l.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '4026'
     year: '2014'
     type:
@@ -184715,6 +190512,14 @@
       abbr: AMS
     revision: U
   :file: data/sae-ams4041u.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '4041'
+    year: '2014'
+    type:
+      abbr: AS
+    revision: B
+  :file: data/sae-as4041b.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '4042'
@@ -193466,6 +199271,14 @@
   :file: data/sae-as4138d.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '4138'
+    year: '2014'
+    type:
+      abbr: AS
+    revision: C
+  :file: data/sae-as4138c.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '4139'
     year: '2014'
     type:
@@ -200938,6 +206751,14 @@
       abbr: AS
     revision: D
   :file: data/sae-as4230d.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '4230'
+    year: '2015'
+    type:
+      abbr: AS
+    revision: C
+  :file: data/sae-as4230c.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '4231'
@@ -243970,6 +249791,14 @@
   :file: data/sae-as5103b.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '5103'
+    year: '2014'
+    type:
+      abbr: AS
+    revision: A
+  :file: data/sae-as5103a.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '5104'
     year: '2013'
     type:
@@ -248611,6 +254440,14 @@
       abbr: AS
     revision: C
   :file: data/sae-as5240c.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '5240'
+    year: '2014'
+    type:
+      abbr: AS
+    revision: B
+  :file: data/sae-as5240b.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '5241'
@@ -255436,6 +261273,14 @@
   :file: data/sae-as5393a.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '5393'
+    year: '2007'
+    type:
+      abbr: AMS
+    revision: G
+  :file: data/sae-ams5393g.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '5394'
     year: '2007'
     type:
@@ -260002,6 +265847,14 @@
       abbr: AMS-P
     revision: B
   :file: data/sae-amsp5510b.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '5510'
+    year: '2014'
+    type:
+      abbr: AMS
+    revision: S
+  :file: data/sae-ams5510s.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '5511'
@@ -285565,6 +291418,14 @@
   :file: data/sae-ams5793c.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '5793'
+    year: '2015'
+    type:
+      abbr: AS
+    revision: A
+  :file: data/sae-as5793a.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '5794'
     year: '2014'
     type:
@@ -287039,6 +292900,14 @@
       abbr: AMS
     revision: C
   :file: data/sae-ams5810c.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '5810'
+    year: '2015'
+    type:
+      abbr: AS
+    revision: A
+  :file: data/sae-as5810a.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '5811'
@@ -307947,6 +313816,15 @@
   :file: data/sae-j635_201806.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '635'
+    date:
+      year: 2008
+      month: 11
+    type:
+      abbr: J
+  :file: data/sae-j635_200811.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '6350'
     year: '2015'
     type:
@@ -313019,6 +318897,14 @@
   :file: data/sae-ams6427p.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '6427'
+    year: '2014'
+    type:
+      abbr: AMS
+    revision: M
+  :file: data/sae-ams6427m.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '6428'
     year: '2014'
     type:
@@ -317410,6 +323296,14 @@
   :file: data/sae-ams6479f.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '6479'
+    part: '2'
+    year: '2020'
+    type:
+      abbr: AS
+  :file: data/sae-as6479-2.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '648'
     year: '2016'
     type:
@@ -318488,6 +324382,13 @@
       abbr: AMS
     revision: C
   :file: data/sae-ams6496c.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '6496'
+    year: '2014'
+    type:
+      abbr: AS
+  :file: data/sae-as6496.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '6497'
@@ -335492,6 +341393,14 @@
   :file: data/sae-ams7459e.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '7459'
+    year: '2015'
+    type:
+      abbr: AS
+    revision: C
+  :file: data/sae-as7459c.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '746'
     year: '2011'
     type:
@@ -335738,6 +341647,14 @@
       abbr: AS
     revision: F
   :file: data/sae-as7461f.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '7461'
+    year: '2015'
+    type:
+      abbr: AS
+    revision: D
+  :file: data/sae-as7461d.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '7464'
@@ -338672,6 +344589,13 @@
   :file: data/sae-as758.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: 758-2
+    year: '2005'
+    type:
+      abbr: ARIC
+  :file: data/sae-aric758-2.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '759'
     date:
       year: 2014
@@ -339055,6 +344979,13 @@
       abbr: AIR
     revision: A
   :file: data/sae-air764a.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '764'
+    year: '2005'
+    type:
+      abbr: ARIC
+  :file: data/sae-aric764.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '765'
@@ -340904,6 +346835,13 @@
     type:
       abbr: AIR
   :file: data/sae-air78.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '78'
+    year: '1978'
+    type:
+      abbr: AE4L
+  :file: data/sae-ae4l-78.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '780'
@@ -351732,6 +357670,14 @@
   :file: data/sae-as81969-16b.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '81969'
+    part: '22'
+    year: '2015'
+    type:
+      abbr: AS
+  :file: data/sae-as81969-22.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '81985'
     year: '2004'
     type:
@@ -360986,6 +366932,24 @@
   :file: data/sae-as85049-75b.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '85049'
+    part: '4'
+    year: '2015'
+    type:
+      abbr: AS
+    revision: C
+  :file: data/sae-as85049-4c.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '85049'
+    part: '6'
+    year: '2008'
+    type:
+      abbr: AS
+    revision: A
+  :file: data/sae-as85049-6a.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '85052'
     part: '1'
     year: '2015'
@@ -364913,6 +370877,14 @@
       abbr: AMS-S
     revision: F
   :file: data/sae-amss8802f.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '8802'
+    year: '2015'
+    type:
+      abbr: AMS-S
+    revision: D
+  :file: data/sae-amss8802d.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '8804'
@@ -369198,6 +375170,14 @@
   :file: data/sae-as91691.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '91691'
+    year: '2015'
+    type:
+      abbr: AS
+    revision: B
+  :file: data/sae-as91691b.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '917'
     date:
       year: 2014
@@ -369561,6 +375541,30 @@
     type:
       abbr: J
   :file: data/sae-j92_201906.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '92.1'
+    part: '96'
+    year: '1996'
+    type:
+      abbr: B
+  :file: data/sae-b-92-1-96.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '92.1'
+    year: '1996'
+    type:
+      abbr: B
+    revision: B
+  :file: data/sae-b-92-1b.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '92.2'
+    year: '1989'
+    type:
+      abbr: ANSIB
+    revision: M
+  :file: data/sae-ansib92-2m.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '920'
@@ -382545,3 +388549,80 @@
     type:
       abbr: SAE
   :file: data/sae-sae9990-2.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: AB3D
+    year: '2016'
+    type:
+      abbr: EIA
+  :file: data/sae-eiaab3d.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: CALS
+    year: '2016'
+    type:
+      abbr: EIA
+  :file: data/sae-eiacals.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: EDIF1
+    year: '2016'
+    type:
+      abbr: EIA
+  :file: data/sae-eiaedif1.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: EDIF2
+    year: '2016'
+    type:
+      abbr: EIA
+  :file: data/sae-eiaedif2.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: EDIFAG1
+    year: '2016'
+    type:
+      abbr: EIA
+  :file: data/sae-eiaedifag1.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: EP12A
+    year: '2016'
+    type:
+      abbr: EIA
+  :file: data/sae-eiaep12a.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: EP2F
+    year: '2016'
+    type:
+      abbr: EIA
+  :file: data/sae-eiaep2f.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: GEB0002
+    year: '2014'
+    type:
+      abbr: GEIA
+  :file: data/sae-geiageb0002.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: QAB7
+    year: '2016'
+    type:
+      abbr: EIA
+  :file: data/sae-eiaqab7.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: RS431
+    year: '2015'
+    type:
+      abbr: EIA
+  :file: data/sae-eiars431.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: SE0001
+    year: '2014'
+    type:
+      abbr: GEIA
+  :file: data/sae-geiase0001.yaml

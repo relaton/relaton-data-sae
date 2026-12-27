@@ -27,26 +27,37 @@ contributor:
     name:
     - content: Truck and Bus Wheel Committee
 - role:
-  - type: publisher
-  organization:
-    name:
-    - content: SAE International
-- role:
   - type: authorizer
   organization:
     name:
     - content: SAE International
     abbreviation:
       content: SAE
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: SAE International
+    abbreviation:
+      content: SAE
+    identifier:
+    - type: uri
+      content: https://www.sae.org/
+language:
+- en
+script:
+- Latn
 abstract:
 - language: en
   script: Latn
-  content: |-
-    <p>This SAE Information Report lists the symbols used by suppliers of truck, trailer, and bus wheel seals to identify their products.
-    These symbols appear on seals and packaging.
-
-    1.1	Purpose
-    The purpose of this document is to provide users of truck, trailer, and bus wheel seals a means of identifying the suppliers of all such components by use of the symbology utilized by the suppliers on their components and packaging.</p>
+  content: "<p>This SAE Information Report lists the symbols used by suppliers of
+    truck, trailer, and bus wheel seals to identify their products.\nThese symbols
+    appear on seals and packaging.\n\n1.1\tPurpose\nThe purpose of this document is
+    to provide users of truck, trailer, and bus wheel seals a means of identifying
+    the suppliers of all such components by use of the symbology utilized by the suppliers
+    on their components and packaging.</p>"
 place:
 - city: 400 Commonwealth Drive
 - city: Warrendale

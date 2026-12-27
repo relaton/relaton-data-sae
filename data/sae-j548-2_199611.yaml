@@ -27,17 +27,28 @@ contributor:
     name:
     - content: Spark Plug Task Force
 - role:
-  - type: publisher
-  organization:
-    name:
-    - content: SAE International
-- role:
   - type: authorizer
   organization:
     name:
     - content: SAE International
     abbreviation:
       content: SAE
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: SAE International
+    abbreviation:
+      content: SAE
+    identifier:
+    - type: uri
+      content: https://www.sae.org/
+language:
+- en
+script:
+- Latn
 abstract:
 - language: en
   script: Latn
