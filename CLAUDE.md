@@ -2,6 +2,13 @@
 
 Data repo for `Relaton::Sae` (relaton >= 3.1.0). See README.adoc.
 
+- The shared crawler.yml runs `bundle exec relaton-fetch sae` while the Gemfile
+  contains the text `relaton-fetch`, comments included. `crawler.rb` is the
+  rollback path: delete every mention of the name to use it.
+- Keep `relaton` and `relaton-fetch` both on git `main`. The relaton-fetch
+  registry loads every adapter, so a released `relaton` can lack a flavor and
+  stop the crawl (`cannot load such file -- relaton/api`). After a Gemfile
+  change, run `bundle update` and `bundle exec rake`: CI does not run the specs.
 - `crawler.rb` deletes `index-v*.{yaml,zip}` (never `data/`), then calls
   `Relaton::Sae::DataFetcher.fetch "sae-crossref", prune: true` (Crossref,
   ~14 min). Prune mode removes stale files only after a >= 90% crawl. It
