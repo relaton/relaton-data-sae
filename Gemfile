@@ -2,11 +2,9 @@
 
 source "https://rubygems.org"
 
-# The SAE flavor lives in the combined `relaton` gem. Use git main, not a
-# release, while the producer gem below comes from git main: it loads all its
-# adapters on each run, and `Relaton::Api` (relaton/relaton#958) is in no
-# release up to 3.1.68.
-gem "relaton", git: "https://github.com/relaton/relaton.git", branch: "main"
+# The SAE flavor lives in the combined `relaton` gem; 3.1.69 also carries
+# `Relaton::Api` (relaton/relaton#958), which relaton-fetch's registry loads.
+gem "relaton", "~> 3.1", ">= 3.1.69"
 
 # relaton-fetch is the producer side: the shared crawler.yml runs
 # `bundle exec relaton-fetch <dataset>` while this Gemfile names the gem,
