@@ -1,7 +1,8 @@
 # frozen_string_literal: true
 
-# Crawler entry point. relaton/support's shared crawler.yml runs
-# `bundle exec ruby crawler.rb`, then zips every changed index*.yaml and
+# Rollback crawler. relaton/support's shared crawler.yml runs
+# `bundle exec ruby crawler.rb` only when the Gemfile does not contain the text
+# `relaton-fetch`, then zips every changed index*.yaml and
 # commits data/ with the yaml and zip. Nothing is zipped here.
 #
 # Walks SAE's Crossref deposits (prefix 10.4271, type standard; ~48 requests

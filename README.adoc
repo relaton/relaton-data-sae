@@ -39,8 +39,10 @@ deletes the old `index-v*` files first, and it runs in prune mode. Prune mode
 deletes the files of withdrawn editions, but only when the crawl wrote at least
 90% of the existing corpus. A crawl that stops early keeps `data/` as it was.
 
-The daily `Crawler` workflow runs `crawler.rb` and commits the result. `Deploy`
-then publishes the Pages index.
+The daily `Crawler` workflow runs `bundle exec relaton-fetch sae`, not
+`crawler.rb`, and commits the result. `Deploy` then publishes the Pages index.
+The `Gemfile` takes `relaton` and `relaton-fetch` from git `main`, because
+`relaton-fetch` can need a `relaton` flavor that is not in a release.
 
 == Unindexed documents
 
