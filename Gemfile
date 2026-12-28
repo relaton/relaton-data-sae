@@ -10,7 +10,7 @@ gem "relaton", "~> 3.1", ">= 3.1.69"
 # `bundle exec relaton-fetch <dataset>` while this Gemfile names the gem,
 # instead of `bundle exec ruby crawler.rb`. To roll back, delete
 # this comment and the gem line: the workflow greps this file for the gem name.
-gem "relaton-fetch", git: "https://github.com/relaton/relaton-fetch.git", branch: "main"
+gem "relaton-fetch", "~> 0.1", ">= 0.1.1"
 
 # relaton's gemspec floors pubid at ~> 2.0.9; pin it here too. An older pubid
 # writes index-v2 rows without the month, part and revision, and the consumer
