@@ -63060,6 +63060,16 @@
   :file: data/sae-arp1942b.yaml
 - :id:
     _type: pubid:sae:identifier
+    number: '1942'
+    part: '1'
+    date:
+      year: 2026
+      month: 12
+    type:
+      abbr: J
+  :file: data/sae-j1942-1_202612.yaml
+- :id:
+    _type: pubid:sae:identifier
     number: '1943'
     year: '2012'
     type:
@@ -147935,6 +147945,15 @@
     type:
       abbr: J
   :file: data/sae-j3248_202607.yaml
+- :id:
+    _type: pubid:sae:identifier
+    number: '3248'
+    date:
+      year: 2026
+      month: 12
+    type:
+      abbr: J
+  :file: data/sae-j3248_202612.yaml
 - :id:
     _type: pubid:sae:identifier
     number: '3249'
